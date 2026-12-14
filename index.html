@@ -61,6 +61,15 @@ h2{font-size:clamp(30px,6vw,56px);text-transform:uppercase;letter-spacing:-1px;m
 .step p{font-family:Arial,sans-serif;font-weight:bold;line-height:1.6}
 .gtd .btn{display:inline-block;text-decoration:none;background:var(--lime);color:var(--ink);border-color:var(--lime);margin:0 10px 10px 0}
 .gtd .btn:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
+.invite{background:var(--paper);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
+.invite .row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.invite input{flex:1;min-width:220px;padding:14px 16px;border:3px solid var(--ink);background:#fff;font-family:Arial,sans-serif;font-weight:bold;font-size:15px;outline:none}
+.invite .btn{text-decoration:none;display:inline-block}
+#inviteLink{font-family:Arial,sans-serif;font-weight:bold;word-break:break-all;margin:6px 0 18px}
+table{width:100%;border-collapse:collapse;background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+th,td{padding:13px 16px;text-align:left;font-family:Arial,sans-serif;font-weight:bold;border-bottom:2px solid var(--ink)}
+th{background:var(--ink);color:var(--lime);font-family:Arial Black,Arial,sans-serif;letter-spacing:1px;font-size:13px}
+td.rank{font-family:Arial Black,Arial,sans-serif}
 footer{background:var(--ink);color:var(--lime);text-align:center;padding:34px 20px;font-size:13px;letter-spacing:1px}
 footer a{color:#fff}
 .loading{font-family:Arial,sans-serif;font-weight:bold;padding:20px 0}
@@ -69,7 +78,7 @@ footer a{color:#fff}
 <body>
 <header>
   <div class="logo">DOG<span>-</span>SOCIENTY</div>
-  <nav><a href="#gtd">GTD FREE MINT</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a><a href="https://x.com/DogSocienty" target="_blank" rel="noopener">X / TWITTER</a></nav>
+  <nav><a href="#gtd">GTD FREE MINT</a><a href="#invite">INVITE</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a><a href="https://x.com/DogSocienty" target="_blank" rel="noopener">X / TWITTER</a></nav>
 </header>
 
 <div class="hero">
@@ -106,6 +115,64 @@ footer a{color:#fff}
     <a class="btn" href="https://x.com/DogSocienty/status/2132077788844998938" target="_blank" rel="noopener">LIKE + RETWEET + QUOTE</a>
   </div>
 </section>
+
+
+<section class="invite" id="invite" style="max-width:none">
+  <div style="max-width:1200px;margin:0 auto">
+    <h2>Share Invite</h2>
+    <p class="sub">Make your invite link, share it, and climb the invite leaderboard.</p>
+    <div class="row">
+      <input id="refName" type="text" placeholder="Your X handle or wallet address">
+      <button class="btn" id="makeLink">MAKE MY LINK</button>
+    </div>
+    <p id="inviteLink"></p>
+    <div class="row">
+      <button class="btn" id="copyLink">COPY LINK</button>
+      <a class="btn" id="shareX" href="https://x.com/intent/post?text=DOG-SOCIENTY%20%E2%80%94%202%2C222%20mutant%20street%20dogs.%20Mint%20Dec%2016.%20GTD%20free%20mint%20open%3A&url=https%3A%2F%2Feyescappy.github.io%2FDog-Socienty%2F" target="_blank" rel="noopener">SHARE ON X</a>
+    </div>
+    <h2 style="margin-top:34px">Invite Leaderboard</h2>
+    <p class="sub">Top inviters of the pack.</p>
+    <table>
+      <thead><tr><th>RANK</th><th>INVITER</th><th>INVITES</th></tr></thead>
+      <tbody id="board"><tr><td colspan="3">Loading leaderboard...</td></tr></tbody>
+    </table>
+  </div>
+</section>
+<script>
+(function(){
+  var base='https://eyescappy.github.io/Dog-Socienty/';
+  var input=document.getElementById('refName'),out=document.getElementById('inviteLink'),share=document.getElementById('shareX');
+  function link(){
+    var ref=input.value.trim().replace(/^@/,'');
+    return ref?base+'?ref='+encodeURIComponent(ref):base;
+  }
+  function update(){
+    var l=link();out.textContent=l;
+    share.href='https://x.com/intent/post?text='+encodeURIComponent('DOG-SOCIENTY — 2,222 mutant street dogs. Mint Dec 16. GTD free mint open:')+'&url='+encodeURIComponent(l);
+  }
+  document.getElementById('makeLink').onclick=update;
+  input.addEventListener('input',update);
+  document.getElementById('copyLink').onclick=function(){
+    update();
+    if(navigator.clipboard)navigator.clipboard.writeText(link());
+    this.textContent='COPIED!';
+    var b=this;setTimeout(function(){b.textContent='COPY LINK';},1500);
+  };
+  var params=new URLSearchParams(location.search);
+  if(params.get('ref'))out.textContent='Invited by: '+params.get('ref');
+  else update();
+  fetch('invites.json').then(function(r){return r.json();}).then(function(rows){
+    var tb=document.getElementById('board');
+    if(!rows.length){tb.innerHTML='<tr><td colspan="3">No invites yet — be the first on the board.</td></tr>';return;}
+    rows.sort(function(a,b){return b.invites-a.invites;});
+    tb.innerHTML=rows.map(function(r,i){
+      return '<tr><td class="rank">#'+(i+1)+'</td><td>'+String(r.name).replace(/</g,'&lt;')+'</td><td>'+r.invites+'</td></tr>';
+    }).join('');
+  }).catch(function(){
+    document.getElementById('board').innerHTML='<tr><td colspan="3">Leaderboard coming soon.</td></tr>';
+  });
+})();
+</script>
 
 <section class="about" id="about" style="max-width:none">
   <div style="max-width:1200px;margin:0 auto">
