@@ -128,6 +128,15 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
 .flink small{display:block;font-style:italic;color:var(--muted)}
 .flink span{color:var(--lime)}
 .copy{max-width:880px;margin:30px auto 0;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:Cinzel,serif;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.count{display:flex;gap:10px;justify-content:center;margin:26px auto 8px;max-width:560px}
+.count div{flex:1;border:1px solid var(--line);background:rgba(198,255,0,.04);padding:14px 4px 10px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.count b{display:block;font-family:Cinzel,serif;font-size:34px;line-height:1;color:var(--lime)}
+.count span{font-family:Cinzel,serif;font-size:10px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
+.phases{max-width:560px;margin:24px auto 0;text-align:left}
+.phases .row{display:flex;justify-content:space-between;gap:16px;padding:12px 4px;border-top:1px solid rgba(61,74,18,.55)}
+.phases .k{font-family:Cinzel,serif;font-size:13px;letter-spacing:2px;color:var(--bone)}
+.phases .v{font-family:Cinzel,serif;font-size:15px;color:var(--lime);text-align:right}
+.phases .v small{display:block;font-family:inherit;font-size:11px;letter-spacing:1px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -148,7 +157,7 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
   <a class="btn" href="#gtd"><b>GTD Free Mint</b><small>follow, like, retweet, quote — paste your wallet</small></a>
   <a class="btn ghost" href="#invite"><b>Share Invite</b><small>make your link, climb the leaderboard</small></a>
   <a class="btn ghost" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><b>Follow @DogSocienty</b><small>on x / twitter</small></a>
-  <div class="motto"><i>ᚱ</i>&nbsp; supply 2,222 · mint dec 15 · one lime wall &nbsp;<i>ᚱ</i></div>
+  <div class="motto"><i>ᚱ</i>&nbsp; supply 2,222 · mint dec 15 · 14:30 utc · robinhood chain &nbsp;<i>ᚱ</i></div>
 </div>
 
 <div class="marquee"><div class="track" id="track"></div></div>
@@ -160,7 +169,11 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
     <p class="sub">same direction. same background. every color different.</p>
     <div class="ledger">
       <div class="row"><span class="k">Total supply</span><span class="v">2,222<small>no more will be made</small></span></div>
-      <div class="row"><span class="k">Mint</span><span class="v">December 15<small>gtd free mint first</small></span></div>
+      <div class="row"><span class="k">Mint</span><span class="v">December 15 · 14:30 UTC<small>gtd free mint first</small></span></div>
+      <div class="row"><span class="k">Chain</span><span class="v">Robinhood<small>paid in eth</small></span></div>
+      <div class="row"><span class="k">GTD</span><span class="v">Free<small>guaranteed spot</small></span></div>
+      <div class="row"><span class="k">FCFS</span><span class="v">$0.80<small>paid in eth</small></span></div>
+      <div class="row"><span class="k">Public</span><span class="v">$1.00<small>paid in eth</small></span></div>
       <div class="row"><span class="k">The wall</span><span class="v">Lime<small>solid, always</small></span></div>
       <div class="row"><span class="k">Direction</span><span class="v">Right<small>side profile, always</small></span></div>
       <div class="row"><span class="k">Quality</span><span class="v">Checked by hand<small>defects are thrown out and remade</small></span></div>
@@ -180,8 +193,21 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
   <div class="wrap">
     <div class="mintpanel">
       <div class="eyebrow">the mint</div>
-      <div class="status">Dec 15</div>
-      <p class="sub" style="margin-bottom:28px">2,222 dogs. GTD free mint spots are open now — follow, like, retweet and quote the post, then paste your wallet in the comments.</p>
+      <div class="status">Dec 15 · 14:30 UTC</div>
+      <p class="sub" style="margin-bottom:6px">2,222 dogs on Robinhood Chain. GTD free mint spots are open now — follow, like, retweet and quote the post, then paste your wallet in the comments.</p>
+      <div class="count" id="count">
+        <div><b id="cd">--</b><span>days</span></div>
+        <div><b id="ch">--</b><span>hours</span></div>
+        <div><b id="cm">--</b><span>mins</span></div>
+        <div><b id="cs">--</b><span>secs</span></div>
+      </div>
+      <p class="note" id="countNote">until the mint opens · december 15, 14:30 utc</p>
+      <div class="phases">
+        <div class="row"><span class="k">GTD</span><span class="v">FREE<small>guaranteed</small></span></div>
+        <div class="row"><span class="k">FCFS</span><span class="v">$0.80<small>paid in eth</small></span></div>
+        <div class="row"><span class="k">PUBLIC</span><span class="v">$1.00<small>paid in eth</small></span></div>
+      </div>
+      <div style="height:28px"></div>
       <a class="btn" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><b>Enter GTD Free Mint</b><small>like + retweet + quote, wallet in the comments</small></a>
     </div>
   </div>
@@ -209,7 +235,7 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
     <p class="sub">four chapters, in order.</p>
     <div class="card"><div class="top"><h3>I · The Wall</h3><span class="state">Open</span></div><p>The pack is being built against the lime wall, batch by batch, every color different.</p></div>
     <div class="card"><div class="top"><h3>II · The GTD</h3><span class="state">Open</span></div><p>Follow @DogSocienty, like, retweet and quote the post, paste your wallet in the comments. Guaranteed free mint spots.</p></div>
-    <div class="card"><div class="top"><h3>III · The Mint</h3><span class="state dim">Dec 15</span></div><p>2,222 dogs. GTD first.</p></div>
+    <div class="card"><div class="top"><h3>III · The Mint</h3><span class="state dim">Dec 15</span></div><p>December 15, 14:30 UTC on Robinhood Chain. GTD free, FCFS $0.80, public $1.00 — paid in ETH.</p></div>
     <div class="card"><div class="top"><h3>IV · The Pack</h3><span class="state dim">Sealed</span></div><p>What comes after mint is written later. The wall remembers.</p></div>
   </div>
 </section>
@@ -253,7 +279,8 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
     <p class="sub">answered plainly.</p>
     <details open><summary>How many dogs are there?</summary><p>Total supply is 2,222. The pack is built batch by batch, every color different.</p></details>
     <details><summary>Why do they all face the same way?</summary><p>That is the rule of the pack: same direction, same lime background, different colors. No two dogs are a recolor of the same face.</p></details>
-    <details><summary>When is the mint?</summary><p>Mint opens December 15. GTD free mint spots are open now.</p></details>
+    <details><summary>When is the mint?</summary><p>Mint opens December 15 at 14:30 UTC on Robinhood Chain. GTD free mint spots are open now.</p></details>
+    <details><summary>How much is the mint?</summary><p>GTD is free. FCFS is $0.80 and public is $1.00, both paid in ETH on Robinhood Chain.</p></details>
     <details><summary>How do I get a GTD free mint?</summary><p>Follow <a href="https://x.com/DogSocienty" target="_blank" rel="noopener" style="color:var(--lime)">@DogSocienty</a>, like, retweet and quote <a href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener" style="color:var(--lime)">the post</a>, then paste your wallet address in the comments.</p></details>
     <div class="warn" style="margin-top:36px">
       <h3>◆ Beware of false doors</h3>
@@ -269,7 +296,7 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
 <section class="closing" style="padding-top:0">
   <div class="wrap">
     <h2>Every dog is a vessel.<br><em>Face the wall.</em></h2>
-    <p class="sub">mint december 15 · supply 2,222</p>
+    <p class="sub">mint december 15 · 14:30 utc · robinhood chain · supply 2,222</p>
     <a class="btn" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><b>Enter GTD Free Mint</b><small>before the wall fills</small></a>
     <a class="btn ghost" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><b>Follow @DogSocienty</b></a>
   </div>
@@ -343,6 +370,17 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
     document.getElementById('board').innerHTML='<tr><td colspan="3">Leaderboard coming soon.</td></tr>';
   });
 })();
+
+const mintAt=Date.UTC(2026,11,15,14,30,0);
+function tick(){
+  let diff=mintAt-Date.now();
+  const note=document.getElementById('countNote');
+  if(diff<=0){diff=0;if(note)note.textContent='the mint is open';}
+  const s=Math.floor(diff/1000);
+  const set=(id,v)=>{const el=document.getElementById(id);if(el)el.textContent=String(v).padStart(2,'0');};
+  set('cd',Math.floor(s/86400));set('ch',Math.floor(s%86400/3600));set('cm',Math.floor(s%3600/60));set('cs',s%60);
+}
+tick();setInterval(tick,1000);
 </script>
 </body>
 </html>
