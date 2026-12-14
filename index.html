@@ -59,7 +59,7 @@ footer a{color:#fff}
 <body>
 <header>
   <div class="logo">DOG<span>-</span>SOCIENTY</div>
-  <nav><a href="#gallery">GALLERY</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#about">ABOUT</a><a href="#faq">FAQ</a></nav>
 </header>
 
 <div class="hero">
@@ -82,17 +82,6 @@ footer a{color:#fff}
   <div class="stat"><b>TBA</b><span>MINT</span></div>
 </div>
 
-<section id="gallery">
-  <h2>The Pack</h2>
-  <p class="sub">Every dog in the collection, straight from the repo. Search by name or color.</p>
-  <div class="controls">
-    <input id="search" type="search" placeholder="Search: poodle, cowboy, pink, graffiti...">
-    <button class="btn" id="shuffle">SHUFFLE</button>
-  </div>
-  <div class="loading" id="loading">Loading the pack...</div>
-  <div class="grid" id="grid"></div>
-  <button class="btn more" id="more" hidden>LOAD MORE</button>
-</section>
 
 <section class="about" id="about" style="max-width:none">
   <div style="max-width:1200px;margin:0 auto">
@@ -111,46 +100,12 @@ footer a{color:#fff}
   <details><summary>How many dogs are there?</summary><p>The repo grows batch by batch. The live count is at the top of this page — currently <span class="count">740</span> images, all 1024×1024.</p></details>
   <details><summary>Why do they all face the same way?</summary><p>That is the rule of the pack: same direction, same lime background, different colors. No two dogs are a recolor of the same face.</p></details>
   <details><summary>When is the mint?</summary><p>TBA. The collection is still being built and checked piece by piece.</p></details>
-  <details><summary>Where do the images live?</summary><p>Publicly on GitHub, in the <a href="https://github.com/eyescappy/Dog-Socienty/tree/main/nft">nft folder of eyescappy/Dog-Socienty</a>. This gallery reads straight from there.</p></details>
+  <details><summary>Where do the images live?</summary><p>Publicly on GitHub, in the <a href="https://github.com/eyescappy/Dog-Socienty/tree/main/nft">nft folder of eyescappy/Dog-Socienty</a>.</p></details>
 </section>
 
 <footer>
   DOG-SOCIENTY — <a href="https://github.com/eyescappy/Dog-Socienty">github.com/eyescappy/Dog-Socienty</a>
 </footer>
 
-<script>
-const API='https://api.github.com/repos/eyescappy/Dog-Socienty/contents/nft?per_page=1000';
-const RAW='https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/';
-let all=[],view=[],shown=0;const PAGE=48;
-const grid=document.getElementById('grid'),more=document.getElementById('more'),loading=document.getElementById('loading');
-function render(){
-  const slice=view.slice(shown,shown+PAGE);
-  for(const name of slice){
-    const f=document.createElement('figure');f.className='card';
-    const img=document.createElement('img');img.loading='lazy';img.src=RAW+encodeURIComponent(name);img.alt=name;
-    const c=document.createElement('figcaption');c.textContent=name.replace(/\.webp$/,'');
-    f.append(img,c);grid.append(f);
-  }
-  shown+=slice.length;
-  more.hidden=shown>=view.length;
-  loading.textContent=view.length?('Showing '+shown+' of '+view.length+' dogs'):'No dogs match that search.';
-}
-function setView(list){view=list;shown=0;grid.innerHTML='';render();}
-more.onclick=render;
-document.getElementById('search').addEventListener('input',e=>{
-  const q=e.target.value.trim().toLowerCase();
-  setView(q?all.filter(n=>n.toLowerCase().includes(q)):all);
-});
-document.getElementById('shuffle').onclick=()=>{
-  const a=[...all];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
-  document.getElementById('search').value='';setView(a);
-};
-fetch(API).then(r=>r.json()).then(items=>{
-  all=items.filter(i=>i.type==='file'&&/\.webp$/i.test(i.name)).map(i=>i.name).sort();
-  document.getElementById('count').textContent=all.length;
-  document.querySelectorAll('.count').forEach(el=>el.textContent=all.length);
-  setView(all);
-}).catch(()=>{loading.textContent='Could not load the pack from GitHub. Refresh to try again.';});
-</script>
 </body>
 </html>
