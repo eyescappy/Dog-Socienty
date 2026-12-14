@@ -52,6 +52,15 @@ h2{font-size:clamp(30px,6vw,56px);text-transform:uppercase;letter-spacing:-1px;m
 .faq details{background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:16px 18px;margin-bottom:14px}
 .faq summary{cursor:pointer;font-size:16px}
 .faq p{font-family:Arial,sans-serif;font-weight:bold;margin-top:10px;line-height:1.6}
+.gtd{background:var(--ink);color:var(--paper)}
+.gtd h2{color:var(--lime)}
+.gtd .sub{color:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:22px}
+.step{border:3px solid var(--lime);padding:20px}
+.step b{display:block;font-size:34px;color:var(--pink);margin-bottom:8px}
+.step p{font-family:Arial,sans-serif;font-weight:bold;line-height:1.6}
+.gtd .btn{display:inline-block;text-decoration:none;background:var(--lime);color:var(--ink);border-color:var(--lime);margin:0 10px 10px 0}
+.gtd .btn:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
 footer{background:var(--ink);color:var(--lime);text-align:center;padding:34px 20px;font-size:13px;letter-spacing:1px}
 footer a{color:#fff}
 .loading{font-family:Arial,sans-serif;font-weight:bold;padding:20px 0}
@@ -60,7 +69,7 @@ footer a{color:#fff}
 <body>
 <header>
   <div class="logo">DOG<span>-</span>SOCIENTY</div>
-  <nav><a href="#about">ABOUT</a><a href="#faq">FAQ</a><a href="https://x.com/DogSocienty" target="_blank" rel="noopener">X / TWITTER</a></nav>
+  <nav><a href="#gtd">GTD FREE MINT</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a><a href="https://x.com/DogSocienty" target="_blank" rel="noopener">X / TWITTER</a></nav>
 </header>
 
 <div class="hero">
@@ -84,6 +93,21 @@ footer a{color:#fff}
   <div class="stat"><b>DEC 16</b><span>MINT</span></div>
 </div>
 
+
+
+<section class="gtd" id="gtd" style="max-width:none">
+  <div style="max-width:1200px;margin:0 auto">
+    <h2>GTD Free Mint</h2>
+    <p class="sub">Want a guaranteed free mint spot? Do all three steps, then submit.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><p>Follow <a href="https://x.com/DogSocienty" target="_blank" rel="noopener" style="color:var(--lime)">@DogSocienty</a> on X / Twitter.</p></div>
+      <div class="step"><b>2</b><p>Like, retweet and quote <a href="https://x.com/DogSocienty/status/2132077788844998938" target="_blank" rel="noopener" style="color:var(--lime)">this post</a>.</p></div>
+      <div class="step"><b>3</b><p>Submit your wallet address in your quote post.</p></div>
+    </div>
+    <a class="btn" href="https://x.com/DogSocienty" target="_blank" rel="noopener">FOLLOW @DOGSOCIENTY</a>
+    <a class="btn" href="https://x.com/DogSocienty/status/2132077788844998938" target="_blank" rel="noopener">LIKE + RETWEET + QUOTE</a>
+  </div>
+</section>
 
 <section class="about" id="about" style="max-width:none">
   <div style="max-width:1200px;margin:0 auto">
