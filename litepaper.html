@@ -1,53 +1,75 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dog-Socienty Litepaper 1.0</title>
 <meta property="og:title" content="Dog-Socienty Litepaper 1.0"><meta property="og:image" content="https://dogsocienty.fun/litepaper-hero.webp">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050505;color:#f4f4ea;font-family:Arial,Helvetica,sans-serif;line-height:1.65;overflow-x:hidden}
-.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding:48px 6vw;background:linear-gradient(180deg,rgba(5,5,5,.05) 30%,#050505 96%),url('litepaper-hero.webp') center 18%/cover no-repeat}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,rgba(182,255,0,.28),transparent 42%);animation:pulse 4s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
-.hero>*{position:relative;z-index:1}
-.live{display:inline-block;background:#ff2d55;color:#fff;font-weight:900;padding:7px 16px;border-radius:999px;animation:blink 1.2s infinite}
-@keyframes blink{50%{opacity:.5}}
-.kicker{letter-spacing:5px;color:#b6ff00;font-weight:900;margin-top:18px}
-h1{font-size:clamp(58px,12vw,150px);line-height:.86;margin:12px 0;text-transform:uppercase;text-shadow:8px 8px 0 #000}
-h1 span{color:#b6ff00;-webkit-text-stroke:2px #000}
-.sub{font-size:clamp(19px,3vw,32px);max-width:820px;text-shadow:2px 2px 0 #000}
-.btn{display:inline-block;background:#b6ff00;color:#000;font-weight:900;padding:17px 28px;text-decoration:none;margin:12px 12px 0 0;box-shadow:7px 7px 0 #000;transition:.2s}.btn:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 #000}
-.ticker{background:#b6ff00;color:#000;font-weight:900;white-space:nowrap;overflow:hidden;padding:13px 0;transform:rotate(-1.2deg) scale(1.03);font-size:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#0b0b10;color:#ececf4;font-family:'Space Grotesk',Arial,sans-serif;line-height:1.7;overflow-x:hidden}
+.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding:52px 6vw;background:linear-gradient(180deg,rgba(11,11,16,.05) 25%,#0b0b10 96%),url('litepaper-hero.webp') center 16%/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(255,45,120,.35),transparent 45%),radial-gradient(circle at 15% 30%,rgba(80,120,255,.30),transparent 45%);animation:pulse 5s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{opacity:.4}}
+.hero>div{position:relative;z-index:1}
+.live{display:inline-block;background:linear-gradient(90deg,#ff2d55,#ff7a18);color:#fff;font-weight:700;padding:8px 18px;border-radius:999px;letter-spacing:1px;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.55}}
+.kicker{letter-spacing:6px;color:#ffd166;font-weight:700;margin-top:20px}
+h1{font-family:'Archivo Black',sans-serif;font-size:clamp(54px,11vw,140px);line-height:.9;margin:14px 0;text-transform:uppercase;text-shadow:0 10px 40px #000}
+h1 span{background:linear-gradient(90deg,#b6ff00,#00e5ff,#ff2d78);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(19px,3vw,30px);max-width:820px;text-shadow:0 2px 12px #000}
+.btn{display:inline-block;font-weight:700;padding:16px 30px;border-radius:999px;text-decoration:none;margin:14px 12px 0 0;transition:.25s}
+.btn.primary{background:linear-gradient(90deg,#b6ff00,#7CFC00);color:#0b0b10;box-shadow:0 12px 34px rgba(182,255,0,.35)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn:hover{transform:translateY(-4px) scale(1.03)}
+.ticker{background:linear-gradient(90deg,#ff2d78,#ff7a18,#ffd166);color:#111;font-weight:700;white-space:nowrap;overflow:hidden;padding:13px 0;transform:rotate(-1.2deg) scale(1.03);font-size:19px}
 .ticker div{display:inline-block;animation:tick 16s linear infinite}@keyframes tick{to{transform:translateX(-50%)}}
-.wrap{max-width:1020px;margin:auto;padding:36px 22px 100px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin:38px 0}
-.stat{border:3px solid #b6ff00;padding:24px;background:linear-gradient(160deg,#141414,#090909);transition:.25s}
-.stat:hover{transform:translateY(-8px) rotate(-1deg);background:#b6ff00;color:#000}
-.stat b{font-size:46px;color:#b6ff00;display:block;line-height:1}.stat:hover b{color:#000}
-h2{font-size:clamp(36px,7vw,68px);line-height:.95;margin:78px 0 16px;text-transform:uppercase}h2 span{color:#b6ff00}
-p,li{font-size:20px;color:#dcdccf}.box{border:3px solid #b6ff00;padding:24px;background:#101010;margin:26px 0;word-break:break-all}
-a{color:#b6ff00}
-.chapter{border-left:9px solid #b6ff00;padding:10px 0 10px 22px;margin:30px 0;transition:.25s}.chapter:hover{transform:translateX(12px)}
-.chapter b{font-size:28px;color:#fff}
-.strip{display:flex;overflow:hidden;margin:36px -22px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.wrap{max-width:1040px;margin:auto;padding:40px 22px 110px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:42px 0}
+.stat{border-radius:22px;padding:26px;background:linear-gradient(160deg,#1a1a26,#101018);border:1px solid rgba(255,255,255,.12);transition:.3s}
+.stat:hover{transform:translateY(-8px) rotate(-1deg);border-color:#b6ff00}
+.stat b{font-family:'Archivo Black';font-size:44px;display:block;line-height:1.05}
+.stat:nth-child(1) b{color:#b6ff00}.stat:nth-child(2) b{color:#00e5ff}.stat:nth-child(3) b{color:#ff2d78}.stat:nth-child(4) b{color:#ffd166}
+h2{font-family:'Archivo Black';font-size:clamp(34px,6.5vw,64px);line-height:1;margin:84px 0 18px;text-transform:uppercase}
+h2 span{background:linear-gradient(90deg,#b6ff00,#00e5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+p,li{font-size:20px;color:#cfd0dd}
+.card{border-radius:24px;padding:28px;background:linear-gradient(160deg,#181824,#0f0f16);border:1px solid rgba(255,255,255,.12);margin:28px 0;word-break:break-all;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+a{color:#00e5ff}
+.chapter{border-radius:20px;padding:22px 26px;margin:18px 0;background:rgba(255,255,255,.04);border-left:8px solid #b6ff00;transition:.25s}
+.chapter:nth-child(odd){border-left-color:#ff2d78}.chapter:hover{transform:translateX(12px);background:rgba(255,255,255,.08)}
+.chapter b{font-size:26px;color:#fff}
+.strip{display:flex;overflow:hidden;margin:38px -22px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .strip div{display:flex;gap:16px;padding-right:16px;animation:tick 28s linear infinite}
-.strip img{width:240px;height:240px;object-fit:cover;border:4px solid #b6ff00;transition:.25s}.strip img:hover{transform:scale(1.06) rotate(-2deg)}
-.reveal{opacity:0;transform:translateY(40px);transition:.9s cubic-bezier(.2,.8,.2,1)}.reveal.on{opacity:1;transform:none}
-.float{animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-14px)}}
+.strip img{width:240px;height:240px;object-fit:cover;border-radius:20px;border:3px solid rgba(255,255,255,.25);transition:.25s}
+.strip img:hover{transform:scale(1.07) rotate(-2deg);border-color:#b6ff00}
+details{border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);padding:20px 24px;margin:14px 0}
+summary{font-size:22px;font-weight:700;cursor:pointer;color:#fff}
+.reveal{opacity:0;transform:translateY(42px);transition:.9s cubic-bezier(.2,.8,.2,1)}.reveal.on{opacity:1;transform:none}
+.progress{height:18px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin:14px 0}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b6ff00,#00e5ff,#ff2d78);transition:width 1.4s ease}
 </style></head><body>
 <header class="hero"><div>
 <span class="live">● FCFS LIVE</span>
 <div class="kicker">DOG-SOCIENTY · ROBINHOOD CHAIN</div>
 <h1>Litepaper<br><span>1.0</span></h1>
 <p class="sub">2,222 mutant street dogs on one lime wall. Why holding one dog could change everything.</p>
-<a class="btn" href="https://opensea.io/collection/dog-socienty">Mint on OpenSea</a><a class="btn" href="https://dogsocienty.fun">dogsocienty.fun</a>
+<a class="btn primary" href="https://opensea.io/collection/dog-socienty">Mint on OpenSea</a><a class="btn ghost" href="https://dogsocienty.fun">dogsocienty.fun</a>
 </div></header>
-<div class="ticker"><div>FACE THE WALL 🟩 2,222 MUTANT STREET DOGS 🟩 FCFS LIVE 🟩 REVEAL AFTER MINT 🟩 FACE THE WALL 🟩 2,222 MUTANT STREET DOGS 🟩 FCFS LIVE 🟩 REVEAL AFTER MINT 🟩&nbsp;</div></div>
+<div class="ticker"><div>FACE THE WALL 🐺 2,222 MUTANT STREET DOGS 🐺 FCFS LIVE 🐺 REVEAL AFTER MINT 🐺 FACE THE WALL 🐺 2,222 MUTANT STREET DOGS 🐺 FCFS LIVE 🐺 REVEAL AFTER MINT 🐺&nbsp;</div></div>
 <main class="wrap">
-<div class="stats reveal"><div class="stat"><b>2,222</b>mutant street dogs</div><div class="stat"><b>1</b>lime wall</div><div class="stat"><b>372</b>public spots only</div><div class="stat"><b>0</b>fake promises</div></div>
+<section class="reveal"><h2>Live <span>stats</span></h2>
+<div class="stats">
+<div class="stat"><b id="minted">…</b>dogs minted / 2,222</div>
+<div class="stat"><b id="left">…</b>dogs left</div>
+<div class="stat"><b>372</b>public spots only</div>
+<div class="stat"><b>0</b>fake promises</div></div>
+<div class="progress"><i id="bar"></i></div>
+<p id="statline">Reading the chain live…</p></section>
 <section class="reveal"><h2>Why the <span>wall</span></h2>
 <p>Every dog faces the same lime wall. Side profile. Stitched face. Extra mutant eyes. Dripping paint. Streetwear. The constraint is the identity — you recognize a Dog-Socienty dog in one second, at any size, in any feed. That recognition is the brand, and the brand is what holders carry.</p></section>
 <div class="strip"><div id="dogs"></div></div>
+<section class="reveal"><h2>Why Robinhood <span>Chain</span></h2>
+<p>Robinhood Chain is where the next wave of retail users meets crypto. Cheap mint, fast confirmation, and a young community that actually mints. Dog-Socienty is built for that wave: a $1-class mint anyone can join, distributed first to the chain's own communities — 10,074 GTD wallets and 50,000 FCFS wallets from active Robinhood Chain collections.</p></section>
 <section class="reveal"><h2>The float is <span>tiny</span></h2>
 <p>Most of the pack goes to collab communities first. The holder base is wide, the public supply is small, and there is no big team allocation waiting to dump.</p>
-<div class="box"><b>Distribution</b><ul><li>Team — 50</li><li>GTD · Collab Communities — 1,300 free, max 2 per wallet, 10,074 wallets</li><li>FCFS · Robinhood Chain Communities — 500 at 0.000575 ETH, 50,000 wallets</li><li>Public — 372 at 0.00072 ETH</li></ul></div></section>
+<div class="card"><b>Distribution</b><ul><li>Team — 50</li><li>GTD · Collab Communities — 1,300 free, max 2 per wallet, 10,074 wallets</li><li>FCFS · Robinhood Chain Communities — 500 at 0.000575 ETH, 50,000 wallets</li><li>Public — 372 at 0.00072 ETH</li></ul></div></section>
 <section class="reveal"><h2>The <span>reveal</span></h2>
 <p>Pre-reveal during mint, reveal after sold out / mint end. No rarity sniping. Every minter faces the same blind wall, then the whole pack appears at once.</p></section>
 <section class="reveal"><h2>Road<span>map</span></h2>
@@ -55,14 +77,17 @@ a{color:#b6ff00}
 <div class="chapter"><b>02 · The Reveal</b><p>After sold out / mint end, every dog is revealed on OpenSea.</p></div>
 <div class="chapter"><b>03 · Pack Tools</b><p>Rarity checker, holder wall and community tools on dogsocienty.fun, free for holders.</p></div>
 <div class="chapter"><b>04 · Season Two</b><p>Collabs and holder events, decided with the pack — not promised in advance.</p></div></section>
-<section class="reveal"><h2>Dev <span>log</span></h2>
-<ul><li>Contract deployed on Robinhood Chain, artwork and metadata uploaded before publish</li>
-<li>Allowlists published onchain: GTD 10,074 · FCFS 50,000 — every GTD wallet also in FCFS</li>
-<li>Solo dev, building in public. Updates only from @DogSocienty</li></ul>
-<div class="box"><b>Contract</b><br>0x0936e73dbfe92988d484f2f5cf187808aeeee554<br><br>
+<section class="reveal"><h2>FAQ</h2>
+<details><summary>When is the reveal?</summary><p>After the mint sells out or ends. Every dog reveals at once on OpenSea.</p></details>
+<details><summary>Is there rarity?</summary><p>Yes. Every dog carries Background, Direction, Series and Edition traits. A rarity checker goes live on dogsocienty.fun after reveal.</p></details>
+<details><summary>Will supply increase?</summary><p>No. 2,222 dogs, fixed forever. No second mint of this collection.</p></details>
+<details><summary>Who is building this?</summary><p>A solo dev, building in public. Updates only from @DogSocienty.</p></details></section>
+<section class="reveal"><h2>Anti-<span>scam</span></h2>
+<div class="card"><b>Official contract — Robinhood Chain</b><br>0x0936e73dbfe92988d484f2f5cf187808aeeee554<br><br>
 <b>Mint</b> <a href="https://opensea.io/collection/dog-socienty">opensea.io/collection/dog-socienty</a><br>
-<b>X</b> <a href="https://x.com/DogSocienty">@DogSocienty</a></div>
-<p class="float"><b>The ones who see the bigger picture will take the time to read. Face the wall. 🐺</b></p></section>
+<b>X</b> <a href="https://x.com/DogSocienty">@DogSocienty</a><br><br>
+Links only ever come from @DogSocienty and dogsocienty.fun. Anyone DMing you a mint link is a scammer. The team will never DM you first.</div>
+<p><b>The ones who see the bigger picture will take the time to read. Face the wall. 🐺</b></p></section>
 </main>
 <script>
 const names=['street-pink-beret-poodle','astronaut-beagle','blue-boxer','candy-pomeranian','coral-akita','cowboy-auroraeyes','cowboy-black','cowboy-bone','cowboy-candy','cowboy-chromegold-visor'];
@@ -70,5 +95,15 @@ const box=document.getElementById('dogs');
 [...names,...names].forEach(n=>{const i=document.createElement('img');i.src='https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/'+n+'.webp';i.alt='Dog-Socienty dog';box.appendChild(i);});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-addEventListener('scroll',()=>{document.querySelector('.hero').style.backgroundPositionY=(18+scrollY*.04)+'%';},{passive:true});
+async function stats(){
+ try{
+  const r=await fetch('https://rpc.mainnet.chain.robinhood.com',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'eth_call',params:[{to:'0x0936e73dbfe92988d484f2f5cf187808aeeee554',data:'0x18160ddd'},'latest']})});
+  const j=await r.json();const n=parseInt(j.result,16);
+  document.getElementById('minted').textContent=n.toLocaleString();
+  document.getElementById('left').textContent=(2222-n).toLocaleString();
+  document.getElementById('bar').style.width=(n/2222*100)+'%';
+  document.getElementById('statline').textContent=n.toLocaleString()+' of 2,222 dogs minted onchain. Updated live from Robinhood Chain.';
+ }catch(e){document.getElementById('statline').textContent='Live stats temporarily unavailable — check OpenSea.';}
+}
+stats();setInterval(stats,30000);
 </script></body></html>
