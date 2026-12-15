@@ -18,275 +18,399 @@
 <meta name="twitter:description" content="2,222 mutant street dogs. Mint Dec 16. GTD free mint open.">
 <meta name="twitter:image" content="https://eyescappy.github.io/Dog-Socienty/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
 <link rel="icon" href="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp">
 <style>
-:root{--bg:#050705;--panel:#0a0e06;--lime:#c6ff00;--bone:#ece9dc;--muted:#9a9d8f;--line:#3d4a12;--red:#ff2b2b;--gold:#e8c766}
+:root{
+  --lime:#c6ff00;--lime2:#9be800;--ink:#0a0c05;--paper:#f4f1e4;
+  --pink:#ff4fd8;--cyan:#22d3ee;--orange:#ff7a1a;--violet:#8b5cf6;--red:#ff2b2b;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:radial-gradient(1000px 600px at 50% -120px,rgba(198,255,0,.13),transparent 60%),var(--bg);color:var(--bone);font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.6;overflow-x:hidden}
+body{background:var(--ink);color:var(--paper);font-family:"Space Grotesk",system-ui,sans-serif;font-size:18px;line-height:1.55;overflow-x:hidden}
+::selection{background:var(--pink);color:#fff}
 a{color:inherit}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:rgba(5,7,5,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo img{width:42px;height:42px;border-radius:50%;border:1px solid var(--lime);object-fit:cover;box-shadow:0 0 18px rgba(198,255,0,.45)}
-.logo b{font-family:Cinzel,serif;font-size:17px;letter-spacing:2px}
-.logo b span{color:var(--lime)}
-nav{display:flex;gap:18px;align-items:center}
-nav a{font-family:Cinzel,serif;font-size:12px;letter-spacing:2px;text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--lime)}
-@media(max-width:640px){nav a:not(.cta){display:none}}
-.cta{border:1px solid var(--lime);color:var(--lime)!important;padding:9px 16px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
-.hero{text-align:center;padding:84px 24px 64px;position:relative}
-.rings{position:absolute;left:50%;top:26px;transform:translateX(-50%);width:min(680px,150vw);aspect-ratio:1;border:1px solid rgba(198,255,0,.16);border-radius:50%;pointer-events:none}
-.rings:before,.rings:after{content:"";position:absolute;border-radius:50%;border:1px dashed rgba(198,255,0,.14)}
-.rings:before{inset:52px}.rings:after{inset:112px}
-.emblem{width:168px;height:168px;border-radius:50%;border:2px solid var(--lime);object-fit:cover;box-shadow:0 0 54px rgba(198,255,0,.4);position:relative}
-.eyebrow{font-family:Cinzel,serif;color:var(--lime);font-size:12px;letter-spacing:.38em;text-transform:uppercase;text-align:center;margin-bottom:18px}
-.hero h1{font-family:Cinzel,serif;font-weight:900;font-size:clamp(40px,9vw,84px);line-height:1.04;letter-spacing:1px;text-transform:uppercase;margin:30px 0 18px;position:relative}
-.hero h1 em{color:var(--lime);text-transform:none}
-.hero .intro{font-style:italic;color:var(--muted);font-size:21px}
-.hero p.lead{max-width:680px;margin:22px auto 34px;color:var(--bone)}
+img{display:block}
+.display{font-family:"Archivo Black",sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+.marker{font-family:"Permanent Marker",cursive;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 18px;background:var(--lime);color:var(--ink);border-bottom:3px solid var(--ink)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo img{width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);object-fit:cover}
+.logo b{font-family:"Archivo Black",sans-serif;font-size:18px;letter-spacing:.02em}
+.logo b span{background:var(--ink);color:var(--lime);padding:0 5px}
+nav{display:flex;gap:20px;align-items:center}
+nav a{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+@media(max-width:680px){nav a:not(.cta){display:none}}
+.cta{background:var(--ink);color:var(--lime)!important;padding:10px 18px;border:3px solid var(--ink);box-shadow:4px 4px 0 rgba(10,12,5,.35);transition:transform .12s,box-shadow .12s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(10,12,5,.35);text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:
+  radial-gradient(circle at 85% 12%,rgba(255,79,216,.20),transparent 42%),
+  radial-gradient(circle at 8% 88%,rgba(34,211,238,.16),transparent 40%),
+  var(--ink);padding:70px 0 0;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(198,255,0,.13) 1.4px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.kicker{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;transform:rotate(-2deg);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--lime)}
+.hero h1{font-size:clamp(52px,9.5vw,118px);margin:26px 0 8px}
+.hero h1 .lime{color:var(--lime)}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--paper)}
+.hero .tag{font-family:"Permanent Marker",cursive;color:var(--cyan);font-size:clamp(20px,3.4vw,30px);transform:rotate(-1.5deg);display:inline-block;margin:6px 0 18px}
+.hero p.lead{max-width:560px;color:#d8d5c6;font-size:19px}
 .hero p.lead b{color:var(--lime)}
-.btn{display:block;max-width:560px;margin:0 auto 16px;padding:18px 22px 14px;text-align:center;text-decoration:none;border:1px solid var(--lime);background:linear-gradient(180deg,rgba(198,255,0,.16),rgba(198,255,0,.03));clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);cursor:pointer;font-family:inherit}
-.btn b{display:block;font-family:Cinzel,serif;letter-spacing:.28em;font-size:15px;color:var(--lime);text-transform:uppercase}
-.btn small{display:block;font-style:italic;color:var(--muted);font-size:15px;margin-top:3px}
-.btn.ghost{border-color:var(--line);background:rgba(10,14,6,.6)}
-.btn:hover{background:rgba(198,255,0,.22)}
-.motto{margin-top:38px;padding-top:22px;border-top:1px solid var(--line);font-family:Cinzel,serif;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
-.motto i{color:var(--lime);font-style:normal}
-.marquee{overflow:hidden;padding:10px 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.marquee .track{display:flex;gap:16px;width:max-content;animation:slide 36s linear infinite}
-.marquee img{width:220px;height:220px;object-fit:cover;border:1px solid var(--line);clip-path:polygon(18px 0,100% 0,100% 100%,0 100%,0 18px)}
-@keyframes slide{to{transform:translateX(-50%)}}
-section{padding:88px 0}
-h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(30px,6vw,52px);line-height:1.12;text-transform:uppercase;text-align:center;letter-spacing:1px}
-h2 em{color:var(--lime);text-transform:none}
-.sub{text-align:center;color:var(--muted);font-style:italic;margin:16px auto 36px;max-width:640px}
-.rule{height:1px;background:var(--line);margin:26px auto;max-width:880px}
-.ledger,.card{background:var(--panel);border:1px solid var(--line);padding:28px;margin-bottom:18px}
-.ledger .row{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid rgba(61,74,18,.55)}
+.btnrow{display:flex;gap:16px;flex-wrap:wrap;margin:32px 0 40px}
+.btn{display:inline-block;text-decoration:none;font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:.04em;padding:17px 26px;border:3px solid var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s;background:var(--paper);color:var(--ink);box-shadow:6px 6px 0 rgba(0,0,0,.55)}
+.btn small{display:block;font-family:"Space Grotesk",sans-serif;font-weight:500;text-transform:none;letter-spacing:0;font-size:13px;opacity:.75;margin-top:2px}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 rgba(0,0,0,.55)}
+.btn.primary{background:var(--lime);color:var(--ink)}
+.btn.pink{background:var(--pink);color:#fff}
+.btn.dark{background:var(--ink);color:var(--lime);border-color:var(--lime);box-shadow:6px 6px 0 rgba(198,255,0,.35)}
+.hero-art{position:relative}
+.hero-art .main{width:100%;aspect-ratio:1;object-fit:cover;border:4px solid var(--ink);box-shadow:14px 14px 0 var(--lime);transform:rotate(2deg)}
+.hero-art .mini{position:absolute;width:38%;aspect-ratio:1;object-fit:cover;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--pink);left:-9%;bottom:-7%;transform:rotate(-6deg)}
+.sticker{position:absolute;font-family:"Permanent Marker",cursive;background:var(--paper);color:var(--ink);padding:8px 16px;border:3px solid var(--ink);font-size:19px}
+.sticker.s1{top:-18px;right:6px;transform:rotate(5deg);background:var(--cyan)}
+.sticker.s2{bottom:16px;right:-8px;transform:rotate(-4deg);background:var(--orange);color:#fff}
+.stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--lime);margin-top:74px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{padding:22px 18px;border-right:1px solid rgba(198,255,0,.35);text-align:left}
+.stat:last-child{border-right:none}
+.stat b{font-family:"Archivo Black",sans-serif;font-size:clamp(26px,4vw,42px);color:var(--lime);display:block;line-height:1}
+.stat span{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#b9bba9}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--lime);color:var(--ink);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);overflow:hidden;padding:12px 0;transform:rotate(-1deg) scale(1.02);margin:34px 0 10px}
+.ticker .track{display:flex;gap:38px;width:max-content;animation:tick 26s linear infinite;font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:19px;white-space:nowrap}
+.ticker .track i{font-style:normal;color:var(--pink)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.ticker.rev{background:var(--pink);color:#fff;transform:rotate(1deg) scale(1.02)}
+.ticker.rev .track{animation-direction:reverse}
+.ticker.rev .track i{color:var(--lime)}
+
+/* ---------- dog strip ---------- */
+.strip{overflow:hidden;padding:44px 0 8px}
+.strip .track{display:flex;gap:18px;width:max-content;animation:tick 48s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.strip figure{position:relative;flex:none}
+.strip img{width:248px;height:248px;object-fit:cover;border:3px solid var(--ink);box-shadow:8px 8px 0 rgba(198,255,0,.5)}
+.strip figure:nth-child(odd) img{transform:rotate(-2deg)}
+.strip figure:nth-child(even) img{transform:rotate(2deg);box-shadow:8px 8px 0 rgba(255,79,216,.5)}
+.strip figcaption{position:absolute;left:10px;bottom:10px;background:var(--ink);color:var(--lime);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:4px 9px}
+
+/* ---------- sections ---------- */
+section{padding:96px 0}
+.sec-head{margin-bottom:48px}
+.sec-head .no{font-family:"Permanent Marker",cursive;color:var(--pink);font-size:22px}
+.sec-head h2{font-size:clamp(38px,6.5vw,72px);margin-top:6px}
+.sec-head h2 .lime{color:var(--lime)}
+.sec-head h2 .outline{color:transparent;-webkit-text-stroke:2px var(--paper)}
+.sec-head p{color:#b9bba9;max-width:620px;margin-top:14px;font-size:19px}
+
+/* record / ledger */
+.ledger{border:3px solid var(--lime);background:#101306;box-shadow:12px 12px 0 rgba(198,255,0,.22)}
+.ledger .row{display:flex;justify-content:space-between;align-items:baseline;gap:22px;padding:17px 26px;border-bottom:1px dashed rgba(198,255,0,.35)}
 .ledger .row:last-child{border-bottom:none}
-.ledger .k{font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);padding-top:5px}
-.ledger .v{text-align:right;font-family:Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
-.ledger .v small{display:block;font-family:"EB Garamond",serif;font-style:italic;letter-spacing:0;text-transform:none;color:var(--muted);font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.step{background:var(--panel);border:1px solid var(--line);padding:26px}
-.step .num{font-family:Cinzel,serif;color:var(--lime);font-size:22px;margin-bottom:12px}
-.step h3{font-family:Cinzel,serif;font-size:18px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
-.step p{color:var(--muted)}
-.step a{color:var(--lime)}
-.formula{text-align:center;font-family:Cinzel,serif;font-size:clamp(20px,4.4vw,34px);letter-spacing:.14em;text-transform:uppercase;margin:44px 0 8px}
-.formula b{color:var(--lime)}
-.note{text-align:center;font-style:italic;color:var(--muted)}
-.mintpanel{text-align:center;background:var(--panel);border:1px solid var(--lime);padding:44px 28px;box-shadow:0 0 44px rgba(198,255,0,.12)}
-.mintpanel .status{font-family:Cinzel,serif;font-size:clamp(34px,7vw,58px);font-weight:900;color:var(--lime);letter-spacing:.1em;text-transform:uppercase;margin:12px 0}
-.specimen{max-width:620px;margin:0 auto}
-.frame{position:relative;border:1px solid var(--line)}
-.frame img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.caption{display:flex;justify-content:space-between;background:#000;border-top:1px solid var(--line);padding:11px 16px;font-family:Cinzel,serif;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
-.caption b{color:var(--lime)}
-.thumbs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.thumbs img{width:64px;height:64px;object-fit:cover;border:1px solid var(--line);cursor:pointer;opacity:.75}
-.thumbs img.active{outline:2px solid var(--lime);opacity:1}
-.timeline .card{display:block}
-.timeline .top{display:flex;justify-content:space-between;gap:18px;align-items:baseline}
-.timeline h3{font-family:Cinzel,serif;font-size:20px;letter-spacing:.1em;text-transform:uppercase}
-.timeline .state{font-family:Cinzel,serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);white-space:nowrap}
-.timeline .state.dim{color:var(--muted)}
-.timeline p{color:var(--muted);margin-top:8px}
-.invite input{width:100%;padding:16px 18px;background:#000;border:1px solid var(--line);color:var(--bone);font-family:"EB Garamond",serif;font-size:18px;outline:none;margin-bottom:16px}
-.invite input:focus{border-color:var(--lime)}
-#inviteLink{text-align:center;color:var(--lime);word-break:break-all;margin:4px 0 20px;min-height:28px}
-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
-th,td{padding:14px 18px;text-align:left;border-bottom:1px solid rgba(61,74,18,.55)}
-th{font-family:Cinzel,serif;color:var(--lime);letter-spacing:.3em;font-size:11px;text-transform:uppercase}
-td{color:var(--muted)}
-td.rank{color:var(--gold);font-family:Cinzel,serif}
+.ledger .k{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#b9bba9}
+.ledger .v{font-family:"Archivo Black",sans-serif;text-transform:uppercase;text-align:right;color:var(--paper);font-size:18px}
+.ledger .v em{color:var(--lime);font-style:normal}
+.ledger .v small{display:block;font-family:"Space Grotesk",sans-serif;font-weight:500;text-transform:none;font-size:13.5px;color:#9a9d8f}
+@media(max-width:560px){.ledger .row{flex-direction:column;gap:4px}.ledger .v{text-align:left}}
+.traits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}
+.trait{border:3px solid var(--ink);padding:26px;color:var(--ink);box-shadow:8px 8px 0 rgba(0,0,0,.55);transition:transform .15s}
+.trait:hover{transform:translateY(-6px) rotate(-1deg)}
+.trait .num{font-family:"Permanent Marker",cursive;font-size:24px}
+.trait h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:23px;margin:8px 0}
+.trait p{font-weight:500}
+.trait:nth-child(1){background:var(--lime);transform:rotate(-1deg)}
+.trait:nth-child(2){background:var(--cyan);transform:rotate(1deg)}
+.trait:nth-child(3){background:var(--orange);color:#fff;transform:rotate(-1deg)}
+.trait:nth-child(4){background:var(--pink);color:#fff;transform:rotate(1deg)}
+
+/* mint */
+.mint{background:var(--lime);color:var(--ink);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);position:relative;overflow:hidden}
+.mint:before{content:"2,222";position:absolute;right:-30px;top:-70px;font-family:"Archivo Black",sans-serif;font-size:300px;color:transparent;-webkit-text-stroke:2px rgba(10,12,5,.16);pointer-events:none}
+.mint .sec-head h2 .outline{-webkit-text-stroke-color:var(--ink)}
+.mint .sec-head p{color:#2c340f}
+.count{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 14px;position:relative}
+.count div{background:var(--ink);color:var(--lime);border:3px solid var(--ink);box-shadow:7px 7px 0 rgba(10,12,5,.4);padding:18px 8px 12px;min-width:118px;text-align:center}
+.count b{font-family:"Archivo Black",sans-serif;font-size:52px;line-height:1;display:block}
+.count span{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#cfe89a}
+#countNote{font-family:"Permanent Marker",cursive;font-size:21px;transform:rotate(-1deg);display:inline-block}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin:44px 0 40px;position:relative}
+.phase{background:var(--paper);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:24px;transition:transform .15s}
+.phase:hover{transform:translateY(-6px)}
+.phase .k{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase}
+.phase .price{font-family:"Archivo Black",sans-serif;font-size:40px;line-height:1.05;margin:8px 0 4px}
+.phase .price em{font-style:normal;color:var(--pink)}
+.phase p{color:#454838;font-weight:500;font-size:15.5px}
+.phase.free{background:var(--ink);color:var(--paper)}
+.phase.free p{color:#b9bba9}
+.phase.free .price em{color:var(--lime)}
+
+/* specimens */
+.spec-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+@media(max-width:900px){.spec-grid{grid-template-columns:1fr}}
+.frame{position:relative}
+.frame img{width:100%;aspect-ratio:1;object-fit:cover;border:4px solid var(--ink);box-shadow:14px 14px 0 var(--cyan)}
+.frame .cap{position:absolute;left:16px;bottom:16px;background:var(--ink);color:var(--paper);padding:9px 16px;display:flex;gap:18px;align-items:baseline;border:2px solid var(--lime)}
+.frame .cap b{color:var(--lime);font-family:"Archivo Black",sans-serif}
+.frame .cap span{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border:3px solid transparent;cursor:pointer;opacity:.65;transition:all .15s}
+.thumbs img:hover{opacity:1;transform:scale(1.05) rotate(-2deg)}
+.thumbs img.active{border-color:var(--lime);opacity:1;box-shadow:5px 5px 0 var(--pink)}
+.spec-copy p{color:#d8d5c6;margin-bottom:18px;font-size:19px}
+.spec-copy .big{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:clamp(26px,3.6vw,40px);line-height:1.05;color:var(--paper)}
+.spec-copy .big em{color:var(--lime);font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{border:2px solid var(--lime);color:var(--lime);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+.chips span:nth-child(even){border-color:var(--pink);color:var(--pink)}
+
+/* chapters */
+.chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.chapter{border:3px solid rgba(244,241,228,.25);padding:28px;position:relative;background:#0e1007;transition:border-color .15s,transform .15s}
+.chapter:hover{border-color:var(--lime);transform:translateY(-5px)}
+.chapter .no{font-family:"Archivo Black",sans-serif;font-size:56px;color:transparent;-webkit-text-stroke:2px var(--lime);line-height:1}
+.chapter h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:21px;margin:14px 0 8px}
+.chapter p{color:#b9bba9}
+.chapter .state{position:absolute;top:22px;right:22px;background:var(--lime);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:5px 11px;transform:rotate(3deg)}
+.chapter .state.dim{background:transparent;color:#9a9d8f;border:2px solid #4a4d3e}
+
+/* invite */
+.invite-box{border:3px solid var(--pink);background:#140a12;box-shadow:12px 12px 0 rgba(255,79,216,.3);padding:38px}
+@media(max-width:560px){.invite-box{padding:24px}}
+.invite-box input{width:100%;padding:18px 20px;background:var(--ink);border:3px solid rgba(244,241,228,.3);color:var(--paper);font-family:"Space Grotesk",sans-serif;font-size:18px;outline:none;margin-bottom:18px}
+.invite-box input:focus{border-color:var(--lime)}
+#inviteLink{color:var(--lime);word-break:break-all;font-weight:700;min-height:30px;margin:6px 0 20px}
+table{width:100%;border-collapse:collapse;border:3px solid rgba(244,241,228,.25);background:#0e1007;margin-top:10px}
+th,td{padding:15px 20px;text-align:left;border-bottom:1px dashed rgba(244,241,228,.2)}
+th{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--pink)}
+td{color:#d8d5c6}
+td.rank{font-family:"Archivo Black",sans-serif;color:var(--lime)}
 tr:last-child td{border-bottom:none}
-.lore p{max-width:700px;margin:0 auto 18px;text-align:center;color:var(--bone)}
-.lore .year{text-align:center;font-family:Cinzel,serif;font-size:clamp(44px,9vw,76px);font-weight:900;color:var(--lime);margin:30px 0}
-.traits{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.traits span{font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--bone)}
-.traits i{color:var(--lime);font-style:normal}
-.faq details{border-bottom:1px solid var(--line);padding:20px 4px}
-.faq summary{cursor:pointer;font-size:21px;list-style:none;display:flex;justify-content:space-between;gap:18px}
+
+/* faq */
+.faq details{border:3px solid rgba(244,241,228,.22);margin-bottom:14px;background:#0e1007}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;padding:20px 24px;font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:16px;letter-spacing:.03em}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"◆";color:var(--lime);font-size:13px;padding-top:7px}
-.faq p{color:var(--muted);margin-top:12px;max-width:720px}
-.warn{border:1px solid var(--red);background:rgba(255,43,43,.04);padding:30px}
-.warn h3{font-family:Cinzel,serif;color:var(--red);letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
-.warn li{color:var(--muted);margin:0 0 10px 20px}
+.faq summary:after{content:"+";color:var(--lime);font-size:26px;line-height:.8}
+.faq details[open] summary:after{content:"–";color:var(--pink)}
+.faq details p{color:#b9bba9;padding:0 24px 22px;max-width:760px}
+.faq a{color:var(--lime)}
+.warn{border:3px solid var(--red);background:rgba(255,43,43,.07);padding:30px;margin-top:34px;box-shadow:10px 10px 0 rgba(255,43,43,.25)}
+.warn h3{font-family:"Archivo Black",sans-serif;color:var(--red);text-transform:uppercase;margin-bottom:14px;font-size:20px}
+.warn li{color:#d8d5c6;margin:0 0 9px 20px}
 .warn li::marker{color:var(--red)}
-.closing{text-align:center}
-footer{border-top:1px solid var(--line);padding:56px 24px 34px;text-align:center}
-footer img{width:76px;height:76px;border-radius:50%;border:1px solid var(--lime);object-fit:cover}
-footer .m1{font-style:italic;color:var(--muted);margin-top:18px}
-footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;margin:6px 0 34px}
-.flink{display:flex;justify-content:space-between;max-width:880px;margin:0 auto;padding:16px 4px;border-top:1px solid rgba(61,74,18,.55);text-decoration:none;text-align:left}
-.flink b{font-family:Cinzel,serif;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone)}
-.flink small{display:block;font-style:italic;color:var(--muted)}
-.flink span{color:var(--lime)}
-.copy{max-width:880px;margin:30px auto 0;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:Cinzel,serif;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
-.count{display:flex;gap:10px;justify-content:center;margin:26px auto 8px;max-width:560px}
-.count div{flex:1;border:1px solid var(--line);background:rgba(198,255,0,.04);padding:14px 4px 10px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
-.count b{display:block;font-family:Cinzel,serif;font-size:34px;line-height:1;color:var(--lime)}
-.count span{font-family:Cinzel,serif;font-size:10px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
-.phases{max-width:560px;margin:24px auto 0;text-align:left}
-.phases .row{display:flex;justify-content:space-between;gap:16px;padding:12px 4px;border-top:1px solid rgba(61,74,18,.55)}
-.phases .k{font-family:Cinzel,serif;font-size:13px;letter-spacing:2px;color:var(--bone)}
-.phases .v{font-family:Cinzel,serif;font-size:15px;color:var(--lime);text-align:right}
-.phases .v small{display:block;font-family:inherit;font-size:11px;letter-spacing:1px;color:var(--muted)}
+
+/* closing + footer */
+.closing{text-align:center;background:radial-gradient(circle at 50% 120%,rgba(198,255,0,.22),transparent 60%),var(--ink)}
+.closing h2{font-size:clamp(44px,8.5vw,104px)}
+.closing h2 .lime{color:var(--lime)}
+.closing h2 .outline{color:transparent;-webkit-text-stroke:2.5px var(--paper)}
+.closing .sub{font-family:"Permanent Marker",cursive;color:var(--cyan);font-size:23px;margin:22px 0 36px;transform:rotate(-1deg)}
+.closing .btnrow{justify-content:center}
+footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
+.foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start}
+.foot-brand{display:flex;gap:16px;align-items:center}
+.foot-brand img{width:72px;height:72px;border-radius:50%;border:3px solid var(--lime);object-fit:cover}
+.foot-brand b{font-family:"Archivo Black",sans-serif;font-size:21px;display:block}
+.foot-brand span{color:#9a9d8f}
+.flink{display:flex;justify-content:space-between;gap:40px;padding:13px 4px;border-top:1px dashed rgba(198,255,0,.35);text-decoration:none;min-width:min(420px,86vw)}
+.flink b{text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+.flink small{display:block;color:#9a9d8f}
+.flink>span:last-child{color:var(--lime);font-size:20px}
+.flink:hover b{color:var(--lime)}
+.copy{margin-top:36px;padding-top:18px;border-top:1px solid rgba(244,241,228,.15);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#9a9d8f}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header>
-  <a class="logo" href="#"><img src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Dog-Socienty logo"><b>DOG<span>-</span>SOCIENTY</b></a>
+  <a class="logo" href="#"><img src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Dog-Socienty logo"><b>DOG<span>SOCIENTY</span></b></a>
   <nav>
-    <a href="#gtd">GTD</a><a href="#invite">Invite</a><a href="#faq">FAQ</a>
-    <a class="cta" href="https://x.com/DogSocienty" target="_blank" rel="noopener">Follow</a>
+    <a href="#pack">The Pack</a><a href="#mint">Mint</a><a href="#invite">Invite</a><a href="#faq">FAQ</a>
+    <a class="cta" href="https://x.com/DogSocienty" target="_blank" rel="noopener">Follow ↗</a>
   </nav>
 </header>
 
 <div class="hero">
-  <div class="rings"></div>
-  <img class="emblem" src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Dog-Socienty emblem">
-  <h1>Are you ready<br>to join <em>the pack?</em></h1>
-  <p class="intro">two thousand, two hundred and twenty-two dogs. one lime wall.</p>
-  <p class="lead"><b>ᚱ</b> Dog-Socienty is a pack of mutant street dogs, all in side profile facing right against a solid lime wall. The composition never changes — the dog always does. Breed, fur, hat, braids, jacket and eyes are different every time. No recolors. No defects. Checked by hand, piece by piece.</p>
-  <a class="btn" href="#gtd"><b>GTD Free Mint</b><small>follow, like, retweet, quote — paste your wallet</small></a>
-  <a class="btn ghost" href="#invite"><b>Share Invite</b><small>make your link, climb the leaderboard</small></a>
-  <a class="btn ghost" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><b>Follow @DogSocienty</b><small>on x / twitter</small></a>
-  <div class="motto"><i>ᚱ</i>&nbsp; supply 2,222 · mint dec 16 · 14:30 utc · robinhood chain &nbsp;<i>ᚱ</i></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">★ GTD free mint open ★</span>
+        <h1 class="display">2,222<br><span class="lime">Mutant</span><br><span class="outline">Street Dogs</span></h1>
+        <span class="tag">one lime wall. every color different.</span>
+        <p class="lead">A pack of mutant street dogs, all in side profile facing right against a solid lime wall. The composition never changes — <b>the dog always does.</b> Breed, fur, hat, braids, jacket and eyes are different every time. Checked by hand, piece by piece.</p>
+        <div class="btnrow">
+          <a class="btn primary" href="#mint">GTD Free Mint<small>follow, like, retweet, quote — paste your wallet</small></a>
+          <a class="btn pink" href="#invite">Share Invite<small>make your link, climb the leaderboard</small></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="sticker s1">est. on the wall</span>
+        <img class="main" src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Pink beret poodle, Dog-Socienty">
+        <img class="mini" src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/set151-magenta-samoyed-skater.webp" alt="Magenta samoyed skater">
+        <span class="sticker s2">no two alike!</span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2,222</b><span>Total supply</span></div>
+      <div class="stat"><b>Dec 16</b><span>Mint · 14:30 UTC</span></div>
+      <div class="stat"><b>1,300</b><span>GTD · free</span></div>
+      <div class="stat"><b>Robinhood</b><span>Chain · paid in ETH</span></div>
+    </div>
+  </div>
 </div>
 
-<div class="marquee"><div class="track" id="track"></div></div>
+<div class="ticker" aria-hidden="true"><div class="track" id="tick1"></div></div>
 
-<section>
+<div class="strip"><div class="track" id="strip"></div></div>
+
+<section id="pack">
   <div class="wrap">
-    <div class="eyebrow">ᛏ &nbsp;the record&nbsp; ᛏ</div>
-    <h2>Every dog faces <em>the same wall.</em></h2>
-    <p class="sub">same direction. same background. every color different.</p>
-    <div class="ledger">
-      <div class="row"><span class="k">Total supply</span><span class="v">2,222<small>no more will be made</small></span></div>
-      <div class="row"><span class="k">Mint</span><span class="v">December 16 · 14:30 UTC<small>gtd free mint first</small></span></div>
-      <div class="row"><span class="k">Chain</span><span class="v">Robinhood<small>paid in eth</small></span></div>
+    <div class="sec-head reveal">
+      <span class="no">01 — the record</span>
+      <h2 class="display">Every dog faces<br><span class="lime">the same wall.</span></h2>
+      <p>Same direction. Same background. Every color different. That is the law of the pack — everything else is chaos.</p>
+    </div>
+    <div class="ledger reveal">
+      <div class="row"><span class="k">Total supply</span><span class="v"><em>2,222</em><small>no more will be made</small></span></div>
+      <div class="row"><span class="k">Mint</span><span class="v">December 16 · 14:30 UTC<small>GTD free mint first</small></span></div>
+      <div class="row"><span class="k">Chain</span><span class="v">Robinhood<small>paid in ETH</small></span></div>
       <div class="row"><span class="k">Team</span><span class="v">50<small>allowlist</small></span></div>
-      <div class="row"><span class="k">GTD</span><span class="v">1,300 · Free<small>max 1 per wallet</small></span></div>
-      <div class="row"><span class="k">FCFS</span><span class="v">500 · $0.80<small>max 100 per wallet · paid in eth</small></span></div>
-      <div class="row"><span class="k">Public</span><span class="v">372 · $1.00<small>max 100 per wallet · paid in eth</small></span></div>
-      <div class="row"><span class="k">The wall</span><span class="v">Lime<small>solid, always</small></span></div>
+      <div class="row"><span class="k">GTD</span><span class="v">1,300 · <em>Free</em><small>max 1 per wallet</small></span></div>
+      <div class="row"><span class="k">FCFS</span><span class="v">500 · $0.80<small>max 100 per wallet · paid in ETH</small></span></div>
+      <div class="row"><span class="k">Public</span><span class="v">372 · $1.00<small>max 100 per wallet · paid in ETH</small></span></div>
+      <div class="row"><span class="k">The wall</span><span class="v"><em>Lime</em><small>solid, always</small></span></div>
       <div class="row"><span class="k">Direction</span><span class="v">Right<small>side profile, always</small></span></div>
       <div class="row"><span class="k">Quality</span><span class="v">Checked by hand<small>defects are thrown out and remade</small></span></div>
     </div>
-    <div class="steps">
-      <div class="step"><div class="num">I</div><h3>Stitched</h3><p>Every face is stitched, with extra small eyes watching from the fur.</p></div>
-      <div class="step"><div class="num">II</div><h3>Braided</h3><p>Braids with skull beads, spiked collars, chains and gold padlocks.</p></div>
-      <div class="step"><div class="num">III</div><h3>Splattered</h3><p>Graffiti paint on every jacket, dripping from every jaw.</p></div>
-      <div class="step"><div class="num">IV</div><h3>Different</h3><p>Breed, color, hat and eyes change every time. Never a recolor.</p></div>
-    </div>
-    <div class="formula">same wall <b>=</b> every color <b>×</b> no defects</div>
-    <p class="note">there is no shortcut into the pack. patience is the only multiplier.</p>
-  </div>
-</section>
-
-<section id="gtd" style="padding-top:0">
-  <div class="wrap">
-    <div class="mintpanel">
-      <div class="eyebrow">the mint</div>
-      <div class="status">Dec 16 · 14:30 UTC</div>
-      <p class="sub" style="margin-bottom:6px">2,222 dogs on Robinhood Chain. GTD free mint spots are open now — follow, like, retweet and quote the post, then paste your wallet in the comments.</p>
-      <div class="count" id="count">
-        <div><b id="cd">--</b><span>days</span></div>
-        <div><b id="ch">--</b><span>hours</span></div>
-        <div><b id="cm">--</b><span>mins</span></div>
-        <div><b id="cs">--</b><span>secs</span></div>
-      </div>
-      <p class="note" id="countNote">until the mint opens · december 16, 14:30 utc</p>
-      <div class="phases">
-        <div class="row"><span class="k">TEAM</span><span class="v">50<small>allowlist</small></span></div>
-        <div class="row"><span class="k">GTD</span><span class="v">1,300 · FREE<small>max 1 per wallet</small></span></div>
-        <div class="row"><span class="k">FCFS</span><span class="v">500 · $0.80<small>max 100 per wallet · paid in eth</small></span></div>
-        <div class="row"><span class="k">PUBLIC</span><span class="v">372 · $1.00<small>max 100 per wallet</small></span></div>
-      </div>
-      <div style="height:28px"></div>
-      <a class="btn" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><b>Enter GTD Free Mint</b><small>like + retweet + quote, wallet in the comments</small></a>
+    <div class="traits-grid">
+      <div class="trait reveal"><div class="num">no.1</div><h3>Stitched</h3><p>Every face is stitched, with extra small eyes watching from the fur.</p></div>
+      <div class="trait reveal"><div class="num">no.2</div><h3>Braided</h3><p>Braids with skull beads, spiked collars, chains and gold padlocks.</p></div>
+      <div class="trait reveal"><div class="num">no.3</div><h3>Splattered</h3><p>Graffiti paint on every jacket, dripping from every jaw.</p></div>
+      <div class="trait reveal"><div class="num">no.4</div><h3>Different</h3><p>Breed, colorway, hat and eyes change every single time.</p></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="mint" id="mint">
   <div class="wrap">
-    <div class="eyebrow">⚗ &nbsp;specimens&nbsp; ⚗</div>
-    <h2>From <em>the pack</em></h2>
-    <p class="sub">a few of the dogs, as they were checked and approved.</p>
-    <div class="specimen">
-      <div class="frame">
+    <div class="sec-head reveal">
+      <span class="no" style="color:var(--ink)">02 — the mint</span>
+      <h2 class="display">Dec 16 · <span class="outline">14:30 UTC</span></h2>
+      <p>2,222 dogs on Robinhood Chain. GTD free mint spots are open now — follow, like, retweet and quote the post, then paste your wallet in the comments.</p>
+    </div>
+    <div class="count reveal" id="count">
+      <div><b id="cd">--</b><span>days</span></div>
+      <div><b id="ch">--</b><span>hours</span></div>
+      <div><b id="cm">--</b><span>mins</span></div>
+      <div><b id="cs">--</b><span>secs</span></div>
+    </div>
+    <span id="countNote">until the mint opens — december 16, 14:30 utc</span>
+    <div class="phases">
+      <div class="phase reveal"><span class="k">Team</span><div class="price">50</div><p>Allowlist. Reserved for the team.</p></div>
+      <div class="phase free reveal"><span class="k">GTD</span><div class="price">1,300 · <em>FREE</em></div><p>Max 1 per wallet. Guaranteed spot.</p></div>
+      <div class="phase reveal"><span class="k">FCFS</span><div class="price">500 · <em>$0.80</em></div><p>Max 100 per wallet, paid in ETH.</p></div>
+      <div class="phase reveal"><span class="k">Public</span><div class="price">372 · <em>$1.00</em></div><p>Max 100 per wallet, paid in ETH.</p></div>
+    </div>
+    <a class="btn dark" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener">Enter GTD Free Mint<small>like + retweet + quote, wallet in the comments</small></a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="no">03 — specimens</span>
+      <h2 class="display">Meet <span class="lime">the pack</span></h2>
+      <p>A few of the dogs, as they were checked and approved. Tap a thumbnail to inspect.</p>
+    </div>
+    <div class="spec-grid">
+      <div class="frame reveal">
         <img id="bigImg" src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Specimen">
-        <div class="caption"><span>Specimen</span><b id="bigNum">01 · 10</b><span id="bigName">pink poodle</span></div>
+        <div class="cap"><b id="bigNum">01 / 10</b><span id="bigName">pink poodle</span></div>
       </div>
-      <div class="thumbs" id="thumbs"></div>
+      <div class="spec-copy reveal">
+        <p class="big">One wall.<br><em>Every color.</em></p>
+        <p>They all face the same way because the wall is the law. What changes is everything else — the breed, the fur, the hat, the braids, the jacket, the eyes. A poodle in a beret. A samoyed in a cowboy hat. A labrador in a bandana.</p>
+        <p>Each one checked by hand: no merged arms, no floating shoulders, no wrong scale. If it is defective, it is thrown out and remade.</p>
+        <div class="thumbs" id="thumbs"></div>
+        <div class="chips">
+          <span>Stitched face</span><span>Extra eyes</span><span>Braids</span><span>Spiked collar</span><span>Gold padlock</span><span>Graffiti splatter</span><span>Paint-drip jaw</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="timeline" style="padding-top:0">
+<div class="ticker rev" aria-hidden="true"><div class="track" id="tick2"></div></div>
+
+<section>
   <div class="wrap">
-    <div class="eyebrow">ᛒ &nbsp;the chapters&nbsp; ᛒ</div>
-    <h2>The road <em>to mint</em></h2>
-    <p class="sub">four chapters, in order.</p>
-    <div class="card"><div class="top"><h3>I · The Wall</h3><span class="state">Open</span></div><p>The pack is being built against the lime wall, batch by batch, every color different.</p></div>
-    <div class="card"><div class="top"><h3>II · The GTD</h3><span class="state">Open</span></div><p>Follow @DogSocienty, like, retweet and quote the post, paste your wallet in the comments. Guaranteed free mint spots.</p></div>
-    <div class="card"><div class="top"><h3>III · The Mint</h3><span class="state dim">Dec 16</span></div><p>December 16, 14:30 UTC on Robinhood Chain. Team 50, GTD 1,300 free (max 1 per wallet), FCFS 500 at $0.80, public 372 at $1.00 — paid in ETH.</p></div>
-    <div class="card"><div class="top"><h3>IV · The Pack</h3><span class="state dim">Sealed</span></div><p>What comes after mint is written later. The wall remembers.</p></div>
+    <div class="sec-head reveal">
+      <span class="no">04 — the chapters</span>
+      <h2 class="display">The road <span class="outline">to mint</span></h2>
+      <p>Four chapters, in order. No shortcuts into the pack.</p>
+    </div>
+    <div class="chapters">
+      <div class="chapter reveal"><span class="state">Open</span><div class="no">I</div><h3>The Wall</h3><p>The pack is built against the lime wall, batch by batch, every color different.</p></div>
+      <div class="chapter reveal"><span class="state">Open</span><div class="no">II</div><h3>The GTD</h3><p>Follow @DogSocienty, like, retweet and quote the post, paste your wallet in the comments. Guaranteed free mint spots.</p></div>
+      <div class="chapter reveal"><span class="state dim">Dec 16</span><div class="no">III</div><h3>The Mint</h3><p>December 16, 14:30 UTC on Robinhood Chain. Team 50, GTD 1,300 free, FCFS 500 at $0.80, public 372 at $1.00 — paid in ETH.</p></div>
+      <div class="chapter reveal"><span class="state dim">Sealed</span><div class="no">IV</div><h3>The Pack</h3><p>What comes after mint is written later. The wall remembers.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="invite" id="invite" style="padding-top:0">
+<section id="invite" style="padding-top:0">
   <div class="wrap">
-    <div class="eyebrow">ᚱ &nbsp;share invite&nbsp; ᚱ</div>
-    <h2>Bring them <em>to the wall</em></h2>
-    <p class="sub">make your invite link, share it, and climb the invite leaderboard.</p>
-    <input id="refName" type="text" placeholder="your x handle or wallet address">
-    <button class="btn" id="makeLink"><b>Make My Link</b><small>your own door into the pack</small></button>
-    <p id="inviteLink"></p>
-    <button class="btn ghost" id="copyLink"><b>Copy Link</b></button>
-    <a class="btn ghost" id="shareX" href="#" target="_blank" rel="noopener"><b>Share on X</b><small>post your invite</small></a>
-    <h2 style="margin-top:64px">Invite <em>leaderboard</em></h2>
-    <p class="sub">top inviters of the pack.</p>
-    <table>
+    <div class="sec-head reveal">
+      <span class="no">05 — share invite</span>
+      <h2 class="display">Bring them<br><span class="lime">to the wall</span></h2>
+      <p>Make your invite link, share it everywhere, and climb the invite leaderboard.</p>
+    </div>
+    <div class="invite-box reveal">
+      <input id="refName" type="text" placeholder="your x handle or wallet address">
+      <div class="btnrow" style="margin:0 0 8px">
+        <button class="btn primary" id="makeLink">Make My Link<small>your own door into the pack</small></button>
+        <button class="btn" id="copyLink">Copy Link</button>
+        <a class="btn pink" id="shareX" href="#" target="_blank" rel="noopener">Share on X<small>post your invite</small></a>
+      </div>
+      <p id="inviteLink"></p>
+    </div>
+    <div class="sec-head reveal" style="margin-top:70px;margin-bottom:24px">
+      <h2 class="display" style="font-size:clamp(30px,5vw,52px)">Invite <span class="lime">leaderboard</span></h2>
+      <p>Top inviters of the pack.</p>
+    </div>
+    <table class="reveal">
       <thead><tr><th>Rank</th><th>Inviter</th><th>Invites</th></tr></thead>
       <tbody id="board"><tr><td colspan="3">Loading leaderboard...</td></tr></tbody>
     </table>
   </div>
 </section>
 
-<section class="lore" style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow">ᛒ &nbsp;the codex&nbsp; ᛒ</div>
-    <h2>One wall.<br><em>Every color.</em></h2>
-    <div class="rule"></div>
-    <p>They all face the same way because the wall is the law. What changes is everything else — the breed, the fur, the hat, the braids, the jacket, the eyes. A poodle in a beret. A samoyed in a cowboy hat. A labrador in a bandana. Each one checked by hand: no merged arms, no floating shoulders, no wrong scale. If it is defective, it is thrown out and remade.</p>
-    <div class="year">2,222</div>
-    <div class="traits">
-      <span>Stitched Face</span><i>◆</i><span>Extra Eyes</span><i>◆</i><span>Braids</span><i>◆</i><span>Spiked Collar</span><i>◆</i><span>Gold Padlock</span><i>◆</i><span>Graffiti Splatter</span><i>◆</i><span>Paint Drip Jaw</span>
-    </div>
-  </div>
-</section>
-
 <section class="faq" id="faq" style="padding-top:0">
   <div class="wrap">
-    <div class="eyebrow">⚗ &nbsp;questions&nbsp; ⚗</div>
-    <h2>Asked at <em>the wall</em></h2>
-    <p class="sub">answered plainly.</p>
+    <div class="sec-head reveal">
+      <span class="no">06 — questions</span>
+      <h2 class="display">Asked at <span class="outline">the wall</span></h2>
+      <p>Answered plainly.</p>
+    </div>
     <details open><summary>How many dogs are there?</summary><p>Total supply is 2,222. The pack is built batch by batch, every color different.</p></details>
-    <details><summary>Why do they all face the same way?</summary><p>That is the rule of the pack: same direction, same lime background, different colors. No two dogs are a recolor of the same face.</p></details>
+    <details><summary>Why do they all face the same way?</summary><p>That is the rule of the pack: same direction, same lime background — the breed, colorway, outfit and eyes are what change.</p></details>
     <details><summary>When is the mint?</summary><p>Mint opens December 16 at 14:30 UTC on Robinhood Chain. GTD free mint spots are open now.</p></details>
     <details><summary>How much is the mint?</summary><p>GTD is free (1,300 spots, max 1 per wallet). FCFS is $0.80 (500 spots) and public is $1.00 (372 spots), max 100 per wallet, both paid in ETH on Robinhood Chain. 50 are reserved for the team allowlist.</p></details>
     <details><summary>How is the supply split?</summary><p>2,222 total: 50 team allowlist, 1,300 GTD free, 500 FCFS, and 372 public.</p></details>
-    <details><summary>How do I get a GTD free mint?</summary><p>Follow <a href="https://x.com/DogSocienty" target="_blank" rel="noopener" style="color:var(--lime)">@DogSocienty</a>, like, retweet and quote <a href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener" style="color:var(--lime)">the post</a>, then paste your wallet address in the comments.</p></details>
-    <div class="warn" style="margin-top:36px">
-      <h3>◆ Beware of false doors</h3>
+    <details><summary>How do I get a GTD free mint?</summary><p>Follow <a href="https://x.com/DogSocienty" target="_blank" rel="noopener">@DogSocienty</a>, like, retweet and quote <a href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener">the post</a>, then paste your wallet address in the comments.</p></details>
+    <div class="warn reveal">
+      <h3>⚠ Beware of false doors</h3>
       <ul>
         <li>Only trust links from this page and @DogSocienty on X.</li>
         <li>GTD spots are never sold. Anyone selling one is a scammer.</li>
@@ -296,23 +420,32 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
   </div>
 </section>
 
-<section class="closing" style="padding-top:0">
+<section class="closing">
   <div class="wrap">
-    <h2>Every dog is a vessel.<br><em>Face the wall.</em></h2>
+    <h2 class="display reveal">Face<br><span class="lime">the</span> <span class="outline">wall.</span></h2>
     <p class="sub">mint december 16 · 14:30 utc · robinhood chain · supply 2,222</p>
-    <a class="btn" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><b>Enter GTD Free Mint</b><small>before the wall fills</small></a>
-    <a class="btn ghost" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><b>Follow @DogSocienty</b></a>
+    <div class="btnrow">
+      <a class="btn primary" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener">Enter GTD Free Mint<small>before the wall fills</small></a>
+      <a class="btn pink" href="https://x.com/DogSocienty" target="_blank" rel="noopener">Follow @DogSocienty<small>on x / twitter</small></a>
+    </div>
   </div>
 </section>
 
 <footer>
-  <img src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Dog-Socienty emblem">
-  <p class="m1">same direction, same wall.</p>
-  <p class="m2">every color different</p>
-  <a class="flink" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><span><b>X / Twitter</b><small>@DogSocienty</small></span><span>↗</span></a>
-  <a class="flink" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><span><b>GTD Free Mint Post</b><small>like + retweet + quote, wallet in the comments</small></span><span>↗</span></a>
-  <a class="flink" href="#invite"><span><b>Share Invite</b><small>make your link</small></span><span>↗</span></a>
-  <div class="copy"><span>© Dog-Socienty</span><span>2,222 · mint dec 16</span></div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="https://raw.githubusercontent.com/eyescappy/Dog-Socienty/main/nft/street-pink-beret-poodle.webp" alt="Dog-Socienty emblem">
+        <div><b>DOG-SOCIENTY</b><span>same direction, same wall.<br>every color different.</span></div>
+      </div>
+      <div>
+        <a class="flink" href="https://x.com/DogSocienty" target="_blank" rel="noopener"><span><b>X / Twitter</b><small>@DogSocienty</small></span><span>↗</span></a>
+        <a class="flink" href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener"><span><b>GTD Free Mint Post</b><small>like + retweet + quote, wallet in the comments</small></span><span>↗</span></a>
+        <a class="flink" href="#invite"><span><b>Share Invite</b><small>make your link</small></span><span>↗</span></a>
+      </div>
+    </div>
+    <div class="copy"><span>© Dog-Socienty</span><span>2,222 · mint dec 16</span></div>
+  </div>
 </footer>
 
 <script>
@@ -330,22 +463,34 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
     ['street-tan-corgi-greencap.webp','tan corgi'],
     ['street-hotpink-spitz-blackcap.webp','hot pink spitz']
   ];
-  var track=document.getElementById('track');
-  dogs.concat(dogs).forEach(function(d){
-    var img=document.createElement('img');img.src=RAW+d[0];img.alt=d[1];img.loading='lazy';track.appendChild(img);
+  // tickers
+  var words=['2,222 dogs','mint dec 16','14:30 utc','robinhood chain','gtd free mint','one lime wall','every color different','face the wall'];
+  ['tick1','tick2'].forEach(function(id){
+    var t=document.getElementById(id),html='';
+    for(var r=0;r<2;r++)words.forEach(function(w){html+='<span>'+w+'</span><i>★</i>';});
+    t.innerHTML=html;
   });
+  // dog strip
+  var strip=document.getElementById('strip');
+  dogs.concat(dogs).forEach(function(d,i){
+    var fig=document.createElement('figure');
+    fig.innerHTML='<img src="'+RAW+d[0]+'" alt="'+d[1]+'" loading="lazy"><figcaption>#'+String((i%10)+1).padStart(2,'0')+' · '+d[1]+'</figcaption>';
+    strip.appendChild(fig);
+  });
+  // specimens
   var big=document.getElementById('bigImg'),num=document.getElementById('bigNum'),name=document.getElementById('bigName'),thumbs=document.getElementById('thumbs');
   dogs.forEach(function(d,i){
     var img=document.createElement('img');img.src=RAW+d[0];img.alt=d[1];img.loading='lazy';
     if(i===0)img.className='active';
     img.onclick=function(){
       big.src=RAW+d[0];big.alt=d[1];
-      num.textContent=('0'+(i+1)).slice(-2)+' · 10';name.textContent=d[1];
+      num.textContent=String(i+1).padStart(2,'0')+' / 10';name.textContent=d[1];
       thumbs.querySelectorAll('img').forEach(function(x){x.classList.remove('active');});
       img.classList.add('active');
     };
     thumbs.appendChild(img);
   });
+  // invite
   var base='https://eyescappy.github.io/Dog-Socienty/';
   var input=document.getElementById('refName'),out=document.getElementById('inviteLink'),share=document.getElementById('shareX');
   function link(){var ref=input.value.trim().replace(/^@/,'');return ref?base+'?ref='+encodeURIComponent(ref):base;}
@@ -357,8 +502,8 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
   input.addEventListener('input',update);
   document.getElementById('copyLink').onclick=function(){
     update();if(navigator.clipboard)navigator.clipboard.writeText(link());
-    var b=this.querySelector('b');b.textContent='Copied';
-    setTimeout(function(){b.textContent='Copy Link';},1500);
+    var b=this;b.firstChild.textContent='Copied ✓';
+    setTimeout(function(){b.firstChild.textContent='Copy Link';},1500);
   };
   var params=new URLSearchParams(location.search);
   if(params.get('ref'))out.textContent='invited by: '+params.get('ref');else update();
@@ -372,13 +517,16 @@ footer .m2{font-family:Cinzel,serif;letter-spacing:.2em;text-transform:uppercase
   }).catch(function(){
     document.getElementById('board').innerHTML='<tr><td colspan="3">Leaderboard coming soon.</td></tr>';
   });
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 })();
 
 const mintAt=Date.UTC(2026,11,16,14,30,0);
 function tick(){
   let diff=mintAt-Date.now();
   const note=document.getElementById('countNote');
-  if(diff<=0){diff=0;if(note)note.textContent='the mint is open';}
+  if(diff<=0){diff=0;if(note)note.textContent='the mint is open — face the wall!';}
   const s=Math.floor(diff/1000);
   const set=(id,v)=>{const el=document.getElementById(id);if(el)el.textContent=String(v).padStart(2,'0');};
   set('cd',Math.floor(s/86400));set('ch',Math.floor(s%86400/3600));set('cm',Math.floor(s%3600/60));set('cs',s%60);
