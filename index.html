@@ -308,7 +308,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
     <div class="sec-head reveal">
       <span class="no" style="color:var(--ink)">02 — the mint</span>
       <h2 class="display">Dec 15 · <span class="outline">14:30 UTC</span></h2>
-      <p>2,222 dogs on Robinhood Chain. GTD free mint spots are open now — follow, like, retweet and quote the post, then paste your wallet in the comments.</p>
+      <p>2,222 dogs on Robinhood Chain. GTD allowlist is final — 10,074 wallets eligible for 1,300 free spots, first come.</p>
     </div>
     <div class="count reveal" id="count">
       <div><b id="cd">--</b><span>days</span></div>
@@ -319,10 +319,44 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
     <span id="countNote">until the mint opens — december 15, 14:30 utc</span>
     <div class="phases">
       <div class="phase reveal"><span class="k">Team</span><div class="price">50</div><p>Allowlist. Reserved for the team.</p></div>
-      <div class="phase free reveal"><span class="k">GTD</span><div class="price">1,300 · <em>FREE</em></div><p>Max 1 per wallet. Guaranteed spot.</p><p><b>10,074 wallets allowlisted</b> — top holders of Mutant Broker Apes, Vaultlings, Shiesty Ghost, CCFF00 Squares &amp; Circles, SKNOTS, Cash Grab, Clay StonKz, PERPs, TMO Initiates, Suited Ape Society, WIF Outlaws, Ape Hood, Companions by WFit, Chain Society, VAMPS, Hooja, StonkBrokers, Yield Field Deeds, Sassy Oracles, HOOD MFERS, Podas, Unicorn Grand Prix, Dream Hood &amp; NorthBound.</p></div>
+      <div class="phase free reveal"><span class="k">GTD</span><div class="price">1,300 · <em>FREE</em></div><p>Max 1 per wallet. 10,074 wallets eligible · 1,300 spots · first come.</p><p><b>10,074 wallets allowlisted</b> — top holders of Mutant Broker Apes, Vaultlings, Shiesty Ghost, CCFF00 Squares &amp; Circles, SKNOTS, Cash Grab, Clay StonKz, PERPs, TMO Initiates, Suited Ape Society, WIF Outlaws, Ape Hood, Companions by WFit, Chain Society, VAMPS, Hooja, StonkBrokers, Yield Field Deeds, Sassy Oracles, HOOD MFERS, Podas, Unicorn Grand Prix, Dream Hood &amp; NorthBound.</p></div>
       <div class="phase reveal"><span class="k">FCFS</span><div class="price">500 · <em>$0.80</em></div><p>Max 100 per wallet, paid in ETH.</p><p><b>50,000 wallets allowlisted</b> — the widest door on Robinhood Chain. Holders from across the chain, first come first served.</p></div>
       <div class="phase reveal"><span class="k">Public</span><div class="price">372 · <em>$1.00</em></div><p>Max 100 per wallet, paid in ETH.</p></div>
     </div>
+    <div class="reveal" style="background:#111;color:#fff;border:3px solid #111;box-shadow:8px 8px 0 #111;padding:22px;margin:28px 0;text-align:left">
+      <h3 style="margin:0 0 8px;font-size:28px">CHECK YOUR WALLET 🟩</h3>
+      <p style="margin:0 0 14px">Paste your wallet to check GTD / FCFS eligibility.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <input id="walletInput" placeholder="0x..." autocomplete="off" spellcheck="false" style="flex:1;min-width:240px;padding:14px;font-size:16px;border:3px solid #b6ff00;background:#fff;color:#111">
+        <button id="walletCheck" style="padding:14px 22px;font-size:16px;font-weight:900;background:#b6ff00;color:#111;border:3px solid #b6ff00;cursor:pointer">CHECK</button>
+      </div>
+      <p id="walletResult" style="margin:14px 0 0;font-weight:800;min-height:24px"></p>
+    </div>
+    <script>
+    (function(){
+      let cache=null;
+      async function load(){
+        if(cache) return cache;
+        const [g,f]=await Promise.all([fetch('gtd.txt').then(r=>r.text()),fetch('fcfs.txt').then(r=>r.text())]);
+        cache={gtd:new Set(g.trim().split(/\s+/)),fcfs:new Set(f.trim().split(/\s+/))};
+        return cache;
+      }
+      async function check(){
+        const v=document.getElementById('walletInput').value.trim().toLowerCase();
+        const out=document.getElementById('walletResult');
+        if(!/^0x[0-9a-f]{40}$/.test(v)){out.textContent='Paste a valid 0x wallet address.';return;}
+        out.textContent='Checking...';
+        try{
+          const {gtd,fcfs}=await load();
+          if(gtd.has(v)) out.textContent='✅ GTD + FCFS — you are eligible for the free GTD mint (1,300 spots, first come) and FCFS.';
+          else if(fcfs.has(v)) out.textContent='✅ FCFS — you are eligible for the FCFS mint (500 spots, 0.000575 ETH).';
+          else out.textContent='❌ Not on GTD/FCFS allowlist. Public mint is open for everyone (372 spots, 0.00072 ETH).';
+        }catch(e){out.textContent='Checker failed to load. Try again.';}
+      }
+      document.getElementById('walletCheck').addEventListener('click',check);
+      document.getElementById('walletInput').addEventListener('keydown',e=>{if(e.key==='Enter')check();});
+    })();
+    </script>
     <a class="btn dark" href="https://opensea.io/collection/dog-socienty" target="_blank" rel="noopener">Mint on OpenSea<small>opensea.io/collection/dog-socienty — the only official mint</small></a>
   </div>
 </section>
@@ -406,7 +440,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
     </div>
     <div class="chapters">
       <div class="chapter reveal"><span class="state">Open</span><div class="no">I</div><h3>The Wall</h3><p>The pack is built against the lime wall, batch by batch, every color different.</p></div>
-      <div class="chapter reveal"><span class="state">Open</span><div class="no">II</div><h3>The GTD</h3><p>Follow @DogSocienty, like, retweet and quote the post, paste your wallet in the comments. Guaranteed free mint spots.</p></div>
+      <div class="chapter reveal"><span class="state">Final</span><div class="no">II</div><h3>The GTD</h3><p>10,074 wallets eligible from collab communities. 1,300 free spots, first come. Check eligibility on OpenSea.</p></div>
       <div class="chapter reveal"><span class="state dim">Dec 15</span><div class="no">III</div><h3>The Mint</h3><p>December 15, 14:30 UTC on Robinhood Chain. Team 50, GTD 1,300 free, FCFS 500 at $0.80, public 372 at $1.00 — paid in ETH.</p></div>
       <div class="chapter reveal"><span class="state dim">Sealed</span><div class="no">IV</div><h3>The Pack</h3><p>What comes after mint is written later. The wall remembers.</p></div>
     </div>
@@ -452,7 +486,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
     <details><summary>When is the mint?</summary><p>Mint opens December 15 at 14:30 UTC on Robinhood Chain. GTD free mint spots are open now.</p></details>
     <details><summary>How much is the mint?</summary><p>GTD is free (1,300 spots, max 1 per wallet). FCFS is $0.80 (500 spots) and public is $1.00 (372 spots), max 100 per wallet, both paid in ETH on Robinhood Chain. 50 are reserved for the team allowlist.</p></details>
     <details><summary>How is the supply split?</summary><p>2,222 total: 50 team allowlist, 1,300 GTD free, 500 FCFS, and 372 public.</p></details>
-    <details><summary>How do I get a GTD free mint?</summary><p>Follow <a href="https://x.com/DogSocienty" target="_blank" rel="noopener">@DogSocienty</a>, like, retweet and quote <a href="https://x.com/DogSocienty/status/2132124758930346323" target="_blank" rel="noopener">the post</a>, then paste your wallet address in the comments.</p></details>
+    <details><summary>Am I eligible for the GTD free mint?</summary><p>10,074 wallets from collab communities are allowlisted for 1,300 free spots, first come. Connect your wallet on <a href="https://opensea.io/collection/dog-socienty" target="_blank" rel="noopener">OpenSea</a> to check eligibility.</p></details>
     <details><summary>Why would a whale mint the wall?</summary><p>Because the float is tiny. Only 372 dogs ever reach public sale, and FCFS is capped at 500 — after GTD, just 872 dogs are left for everyone else. A 100-dog position is 4.5% of the entire pack, taken at $0.80–$1.00 entry. On a 2,222 supply, size moves the floor.</p></details>
     <details><summary>Is the distribution whale-friendly or dump-friendly?</summary><p>Whale-friendly by design. 1,300 GTD dogs go out free, max 1 per wallet — that is 1,300 separate holders who paid nothing and have no cost basis to dump into. Broad holder base below, thin paid float above.</p></details>
     <details><summary>How much can one wallet take?</summary><p>GTD is 1 per wallet. FCFS and public allow up to 100 per wallet per stage — built for size, while the stage caps (500 FCFS, 372 public) keep the total float scarce.</p></details>
