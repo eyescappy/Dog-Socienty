@@ -290,7 +290,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
       <div class="row"><span class="k">Team</span><span class="v">50<small>allowlist</small></span></div>
       <div class="row"><span class="k">GTD</span><span class="v">1,300 · <em>Free</em><small>max 2 per wallet · closes 16:00 UTC</small></span></div>
       <div class="row"><span class="k">FCFS</span><span class="v">500 · $0.80<small>max 100 per wallet · paid in ETH</small></span></div>
-      <div class="row"><span class="k">Public</span><span class="v">372 · $1.00<small>max 100 per wallet · paid in ETH</small></span></div>
+      <div class="row"><span class="k">Public</span><span class="v">LIVE · 0.00036 ETH<small>open to everyone · max 100 per wallet · until Dec 16, 19:40 UTC</small></span></div>
       <div class="row"><span class="k">The wall</span><span class="v"><em>Lime</em><small>solid, always</small></span></div>
       <div class="row"><span class="k">Direction</span><span class="v">Right<small>side profile, always</small></span></div>
       <div class="row"><span class="k">Quality</span><span class="v">Checked by hand<small>defects are thrown out and remade</small></span></div>
@@ -317,12 +317,12 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
       <div><b id="cm">--</b><span>mins</span></div>
       <div><b id="cs">--</b><span>secs</span></div>
     </div>
-    <span id="countNote">until the mint opens — december 15, 14:30 utc</span>
+    <span id="countNote">public mint closes — december 16, 19:40 utc</span>
     <div class="phases">
       <div class="phase reveal"><span class="k">Team</span><div class="price">50</div><p>Allowlist. Reserved for the team.</p></div>
-      <div class="phase free reveal"><span class="k">GTD</span><div class="price">1,300 · <em>FREE</em></div><p><b>GTD closed 16:00 UTC. FCFS is live now.</b> 10,074 wallets eligible · 1,300 spots · first come.</p><p><b>10,074 wallets allowlisted</b> — top holders of Mutant Broker Apes, Vaultlings, Shiesty Ghost, CCFF00 Squares &amp; Circles, SKNOTS, Cash Grab, Clay StonKz, PERPs, TMO Initiates, Suited Ape Society, WIF Outlaws, Ape Hood, Companions by WFit, Chain Society, VAMPS, Hooja, StonkBrokers, Yield Field Deeds, Sassy Oracles, HOOD MFERS, Podas, Unicorn Grand Prix, Dream Hood &amp; NorthBound.</p></div>
+      <div class="phase free reveal"><span class="k">GTD</span><div class="price">1,300 · <em>FREE</em></div><p><b>GTD closed. Public is live now for everyone.</b> 10,074 wallets eligible · 1,300 spots · first come.</p><p><b>10,074 wallets allowlisted</b> — top holders of Mutant Broker Apes, Vaultlings, Shiesty Ghost, CCFF00 Squares &amp; Circles, SKNOTS, Cash Grab, Clay StonKz, PERPs, TMO Initiates, Suited Ape Society, WIF Outlaws, Ape Hood, Companions by WFit, Chain Society, VAMPS, Hooja, StonkBrokers, Yield Field Deeds, Sassy Oracles, HOOD MFERS, Podas, Unicorn Grand Prix, Dream Hood &amp; NorthBound.</p></div>
       <div class="phase reveal"><span class="k">FCFS</span><div class="price">500 · <em>$0.80</em></div><p>Max 100 per wallet, paid in ETH.</p><p><b>50,000 wallets allowlisted</b> — the widest door on Robinhood Chain. Holders from across the chain, first come first served.</p></div>
-      <div class="phase reveal"><span class="k">Public</span><div class="price">372 · <em>$1.00</em></div><p>Max 100 per wallet, paid in ETH.</p></div>
+      <div class="phase reveal"><span class="k">Public</span><div class="price">LIVE · <em>0.00036 ETH</em></div><p>Open to everyone. Max 100 per wallet, paid in ETH. Closes Dec 16, 19:40 UTC.</p></div>
     </div>
     <div class="reveal" style="background:#111;color:#fff;border:3px solid #111;box-shadow:8px 8px 0 #111;padding:22px;margin:28px 0;text-align:left">
       <h3 style="margin:0 0 8px;font-size:28px">CHECK YOUR WALLET 🟩</h3>
@@ -351,7 +351,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
           const {gtd,fcfs}=await load();
           if(gtd.has(v)) out.textContent='✅ GTD + FCFS — GTD has closed — you are eligible for the Public mint live now (500 spots, 0.000575 ETH).';
           else if(fcfs.has(v)) out.textContent='✅ FCFS — you are eligible for the FCFS mint (500 spots, 0.000575 ETH).';
-          else out.textContent='❌ Not on GTD/FCFS allowlist. Public mint is open for everyone (1,256 left, 0.00036 ETH).';
+          else out.textContent='❌ Not on GTD/FCFS allowlist. Public mint is open for everyone (0.00036 ETH).';
         }catch(e){out.textContent='Checker failed to load. Try again.';}
       }
       document.getElementById('walletCheck').addEventListener('click',check);
@@ -456,7 +456,7 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
       <p>No fake promises. This is the plan, shipped step by step by the dev.</p>
     </div>
     <div class="chapters">
-      <div class="chapter reveal"><span class="state">Live</span><div class="no">01</div><h3>The Mint</h3><p>Dec 15 on Robinhood Chain. Team 50, GTD 1,300 free, FCFS 500, Public 372. Pre-reveal until mint ends.</p></div>
+      <div class="chapter reveal"><span class="state">Live</span><div class="no">01</div><h3>The Mint</h3><p>Dec 15 on Robinhood Chain. Team 50, GTD 1,300 free, FCFS 500, Public live at 0.00036 ETH. Pre-reveal until mint ends.</p></div>
       <div class="chapter reveal"><span class="state dim">Next</span><div class="no">02</div><h3>The Reveal</h3><p>After sold out / mint end, every dog is revealed on OpenSea. Rarity, traits and the full pack go public.</p></div>
       <div class="chapter reveal"><span class="state dim">Soon</span><div class="no">03</div><h3>Pack Tools</h3><p>Rarity checker, holder wall and community tools on dogsocienty.fun. Built for holders, free to use.</p></div>
       <div class="chapter reveal"><span class="state dim">Later</span><div class="no">04</div><h3>Season Two</h3><p>Collabs, holder events and the next chapter of the wall — decided with the pack, not promised in advance.</p></div>
@@ -511,11 +511,11 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
     <details><summary>How much is the mint?</summary><p>GTD was free (1,300 spots, max 2 per wallet, closed 16:00 UTC). Public is 0.00036 ETH, max 100 per wallet, both paid in ETH on Robinhood Chain. 50 are reserved for the team allowlist.</p></details>
     <details><summary>How is the supply split?</summary><p>2,222 total: 50 team allowlist, 1,300 GTD free, 500 FCFS, and public open.</p></details>
     <details><summary>Am I eligible for the GTD free mint?</summary><p>10,074 wallets from collab communities are allowlisted for 1,300 free spots, first come. Connect your wallet on <a href="https://opensea.io/collection/dog-socienty" target="_blank" rel="noopener">OpenSea</a> to check eligibility.</p></details>
-    <details><summary>Why would a whale mint the wall?</summary><p>Because the float is tiny. Only dogs ever reach public sale, and FCFS is capped at 500 — after GTD, just 872 dogs are left for everyone else. A 100-dog position is 4.5% of the entire pack, taken at $0.80–$1.00 entry. On a 2,222 supply, size moves the floor.</p></details>
+    <details><summary>Why would a whale mint the wall?</summary><p>Because the supply is tiny: 2,222 dogs, no more will be made. A 100-dog position is 4.5% of the entire pack, taken at 0.00036 ETH entry in Public. On a 2,222 supply, size moves the floor.</p></details>
     <details><summary>Is the distribution whale-friendly or dump-friendly?</summary><p>Whale-friendly by design. 1,300 GTD dogs go out free, max 2 per wallet — that is a broad base of holders who paid nothing and have no cost basis to dump into. Broad holder base below, thin paid float above.</p></details>
     <details><summary>How much can one wallet take?</summary><p>GTD is max 2 per wallet. FCFS and public allow up to 100 per wallet per stage — built for size, while the stage caps (500 FCFS, public open) keep the total float scarce.</p></details>
     <details><summary>Why Robinhood Chain, why now?</summary><p>Early chain, early wall. Robinhood Chain is new, gas is cents, and OpenSea already indexes it natively. Dog-Socienty is one of the first loud PFP packs on the chain — the kind of position that gets harder to build after the chain fills up.</p></details>
-    <details><summary>What is the exact mint schedule?</summary><p>December 15, 14:30 UTC: Team (10 min, 50 free) → GTD (until 16:00 UTC, 1,300 free, max 2 per wallet) → FCFS (16:00–19:40 UTC, 500 at $0.80) → Public (1 day, 372 at $1.00). Each stage ends early if its cap sells out.</p></details>
+    <details><summary>What is the exact mint schedule?</summary><p>December 15, 14:30 UTC: Team (10 min, 50 free) → GTD (until 16:00 UTC, 1,300 free, max 2 per wallet) → FCFS (16:00–19:40 UTC, 500 at $0.80) → Public (Dec 15, 19:40 UTC – Dec 16, 19:40 UTC, 0.00036 ETH, open to everyone). Each stage ends early if its cap sells out.</p></details>
     <details><summary>Where is the official mint?</summary><p>Only on OpenSea: <a href="https://opensea.io/collection/dog-socienty" target="_blank" rel="noopener">opensea.io/collection/dog-socienty</a>. Contract: 0x0936e73dbfe92988d484f2f5cf187808aeeee554 on Robinhood Chain. Anything else is a false door.</p></details>
     <details><summary>What makes a dog rare?</summary><p>Every dog shares the lime wall and direction, so rarity lives in the dog itself: breed, colorway, outfit, stitching and mutant eyes. One look at a timeline and you know it is a Dog-Socienty — instant PFP recognition, the trait that carries a floor.</p></details>
     <div class="warn reveal">
@@ -631,11 +631,11 @@ footer{border-top:3px solid var(--lime);padding:54px 0 34px;background:#070904}
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 })();
 
-const mintAt=Date.UTC(2026,11,15,14,30,0);
+const mintAt=Date.UTC(2026,11,16,19,40,0);
 function tick(){
   let diff=mintAt-Date.now();
   const note=document.getElementById('countNote');
-  if(diff<=0){diff=0;if(note)note.textContent='the mint is open — face the wall!';}
+  if(diff<=0){diff=0;if(note)note.textContent='public mint closed — reveal after mint ends. face the wall!';}
   const s=Math.floor(diff/1000);
   const set=(id,v)=>{const el=document.getElementById(id);if(el)el.textContent=String(v).padStart(2,'0');};
   set('cd',Math.floor(s/86400));set('ch',Math.floor(s%86400/3600));set('cm',Math.floor(s%3600/60));set('cs',s%60);
