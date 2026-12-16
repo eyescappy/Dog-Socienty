@@ -46,19 +46,19 @@ summary{font-size:22px;font-weight:700;cursor:pointer;color:#fff}
 .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b6ff00,#00e5ff,#ff2d78);transition:width 1.4s ease}
 </style></head><body>
 <header class="hero"><div>
-<span class="live">● FCFS LIVE</span>
+<span class="live">● PUBLIC LIVE</span>
 <div class="kicker">DOG-SOCIENTY · ROBINHOOD CHAIN</div>
 <h1>Litepaper<br><span>1.0</span></h1>
 <p class="sub">2,222 mutant street dogs on one lime wall. Why holding one dog could change everything.</p>
 <a class="btn primary" href="https://opensea.io/collection/dog-socienty">Mint on OpenSea</a><a class="btn ghost" href="https://dogsocienty.fun">dogsocienty.fun</a>
 </div></header>
-<div class="ticker"><div>FACE THE WALL 🐶 2,222 MUTANT STREET DOGS 🐶 FCFS LIVE 🐶 REVEAL AFTER MINT 🐶 FACE THE WALL 🐶 2,222 MUTANT STREET DOGS 🐶 FCFS LIVE 🐶 REVEAL AFTER MINT 🐶&nbsp;</div></div>
+<div class="ticker"><div>FACE THE WALL 🐶 2,222 MUTANT STREET DOGS 🐶 PUBLIC LIVE 🐶 REVEAL AFTER MINT 🐶 FACE THE WALL 🐶 2,222 MUTANT STREET DOGS 🐶 PUBLIC LIVE 🐶 REVEAL AFTER MINT 🐶&nbsp;</div></div>
 <main class="wrap">
 <section class="reveal"><h2>Live <span>stats</span></h2>
 <div class="stats">
-<div class="stat"><b id="minted">966</b>dogs minted / 2,222</div>
-<div class="stat"><b id="left">1,256</b>dogs left</div>
-<div class="stat"><b>372</b>public spots only</div>
+<div class="stat"><b id="minted">1,015</b>dogs minted / 2,222</div>
+<div class="stat"><b id="left">1,207</b>dogs left</div>
+<div class="stat"><b>0.0002</b>ETH · public mint live</div>
 <div class="stat"><b>0</b>fake promises</div></div>
 <div class="progress"><i id="bar"></i></div>
 <p id="statline">Reading the chain live…</p></section>
@@ -66,10 +66,10 @@ summary{font-size:22px;font-weight:700;cursor:pointer;color:#fff}
 <p>Every dog faces the same lime wall. Side profile. Stitched face. Extra mutant eyes. Dripping paint. Streetwear. The constraint is the identity — you recognize a Dog-Socienty dog in one second, at any size, in any feed. That recognition is the brand, and the brand is what holders carry.</p></section>
 <div class="strip"><div id="dogs"></div></div>
 <section class="reveal"><h2>Why Robinhood <span>Chain</span></h2>
-<p>Robinhood Chain is where the next wave of retail users meets crypto. Cheap mint, fast confirmation, and a young community that actually mints. Dog-Socienty is built for that wave: a $1-class mint anyone can join, distributed first to the chain's own communities — 10,074 GTD wallets and 50,000 FCFS wallets from active Robinhood Chain collections.</p></section>
+<p>Robinhood Chain is where the next wave of retail users meets crypto. Cheap mint, fast confirmation, and a young community that actually mints. Dog-Socienty is built for that wave: a low-cost mint anyone can join, distributed first to the chain's own communities — 10,074 GTD wallets and 50,000 FCFS wallets from active Robinhood Chain collections.</p></section>
 <section class="reveal"><h2>The float is <span>tiny</span></h2>
 <p>Most of the pack goes to collab communities first. The holder base is wide, the public supply is small, and there is no big team allocation waiting to dump.</p>
-<div class="card"><b>Distribution</b><ul><li>Team — 50</li><li>GTD · Collab Communities — 1,300 free, max 2 per wallet, 10,074 wallets</li><li>FCFS · Robinhood Chain Communities — 500 at 0.000575 ETH, 50,000 wallets</li><li>Public — 372 at 0.00036 ETH</li></ul></div></section>
+<div class="card"><b>Distribution</b><ul><li>Team — 50</li><li>GTD · Collab Communities — 1,300 free, max 2 per wallet, 10,074 wallets</li><li>FCFS · Robinhood Chain Communities — 500 at 0.000575 ETH, 50,000 wallets</li><li>Public — live now at 0.0002 ETH, open to everyone, max 100 per wallet, until Dec 16, 19:40 UTC</li></ul></div></section>
 <section class="reveal"><h2>The <span>reveal</span></h2>
 <p>Pre-reveal during mint, reveal after sold out / mint end. No rarity sniping. Every minter faces the same blind wall, then the whole pack appears at once.</p></section>
 <section class="reveal"><h2>Road<span>map</span></h2>
@@ -103,7 +103,7 @@ async function stats(){
   document.getElementById('left').textContent=(2222-n).toLocaleString();
   document.getElementById('bar').style.width=(n/2222*100)+'%';
   document.getElementById('statline').textContent=n.toLocaleString()+' of 2,222 dogs minted onchain. Updated live from Robinhood Chain.';
- }catch(e){document.getElementById('statline').textContent='966 of 2,222 dogs minted onchain. Refreshing live…';setTimeout(stats,8000);}
+ }catch(e){document.getElementById('statline').textContent='1,015 of 2,222 dogs minted onchain. Refreshing live…';setTimeout(stats,8000);}
 }
 stats();setInterval(stats,30000);
 </script></body></html>
