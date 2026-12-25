@@ -39,6 +39,13 @@ mint now, reveal after the mint ends.
 - **Reveal:** after mint ends — until then every minted dog shows the mystery prereveal
 - **Royalty:** 10% creator fee
 
+## Token
+
+**$DOGS** — the Dog-Socienty token on Ink, launched on hookit (Uniswap v4).
+
+- Trade: https://www.hookit.fun/token/0x13d2F85b41Bd8CD522eA56Da3A99577402dadE88
+- Token contract: `0x13d2F85b41Bd8CD522eA56Da3A99577402dadE88`
+
 ## Contract
 
 | | |
