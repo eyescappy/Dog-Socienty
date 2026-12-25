@@ -238,12 +238,12 @@ footer{border-top:4px solid var(--purple);padding:56px 0 34px;background:#080313
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="kicker">★ Mint live today · Dev 11:40 · GTD 12:00 · Public 14:00 UTC ★</span>
+        <span class="kicker">★ NOW LIVE · GTD MINT · Public 14:00 UTC ★</span>
         <h1 class="display">2,222<br><span class="violet">Mutant</span><br><span class="outline">Street Dogs</span></h1>
         <span class="tag">full purple ink. every dog different.</span>
         <p class="lead">A pack of mutant street dogs, all in side profile facing right, splashed across a full purple ink background with <b>INK</b> lettering behind every dog. Breed, fur, hat, braids, jacket and eyes are different every time. Checked by hand, piece by piece — no defects.</p>
         <div class="btnrow">
-          <a class="btn primary" href="https://opensea.io/collection/dogsocientyink" target="_blank" rel="noopener">Mint on OpenSea<small>GTD free 12:00 UTC · Public 0.0005 ETH 14:00 UTC</small></a>
+          <a class="btn primary" href="https://opensea.io/collection/dogsocientyink" target="_blank" rel="noopener">GTD Mint Live on OpenSea<small>Free · max 1 · Public 0.0005 ETH 14:00 UTC</small></a>
           <a class="btn ghost" href="#invite">Share Invite<small>make your link, climb the leaderboard</small></a>
         </div>
       </div>
@@ -312,9 +312,9 @@ footer{border-top:4px solid var(--purple);padding:56px 0 34px;background:#080313
     var CONTRACT_ADDRESS = "";
     (function(){
       var target=new Date('2026-12-25T14:00:00Z').getTime(),cd=document.getElementById('countdown');
-      function tick(){var d=target-Date.now();if(d<=0){cd.textContent='public mint live — 14:00 UTC';return;}
+      function tick(){var d=target-Date.now();if(d<=0){cd.textContent='public mint live now';return;}
         var h=Math.floor(d/3600000),m=Math.floor(d%3600000/60000),sec=Math.floor(d%60000/1000);
-        cd.textContent='opens in '+h+'h '+String(m).padStart(2,'0')+'m '+String(sec).padStart(2,'0')+'s · public 14:00 UTC';}
+        cd.textContent='opens in '+h+'h '+String(m).padStart(2,'0')+'m '+String(sec).padStart(2,'0')+'s · GTD live now, public 14:00 UTC';}
       tick();setInterval(tick,1000);
       var btn=document.getElementById('mintBtn');
       if(CONTRACT_ADDRESS){btn.removeAttribute('disabled');btn.firstChild.textContent='Mint on Ink';}
