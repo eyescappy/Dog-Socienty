@@ -1,0 +1,15 @@
+{
+  "name": "Dog-Socienty #913",
+  "description": "A mutant street dog splashed in full purple ink. Side profile facing right, stitched face, braids, spiked collar and graffiti jacket \u2014 one of 2,222.",
+  "image": "ipfs://REPLACE/913.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Full Purple Ink"
+    },
+    {
+      "trait_type": "Direction",
+      "value": "Right"
+    }
+  ]
+}
